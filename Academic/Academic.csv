@@ -2,69 +2,59 @@
 1,"implement a program that prompts the user for the answer to the Great Question of Life, the Universe and Everything, outputting Yes if the user inputs 42 or (case-insensitively) forty-two or forty two. Otherwise output No","Test Case 1:
 Input:
 42
-
 Output:
 Yes
 
 Test Case 2:
 Input:
 Forty-Two
-
 Output:
 Yes
 
 Test Case 3:
 Input:
 forty two
-
 Output:
 Yes
 
 Test Case 4:
 Input:
 50
-
 Output:
 No
 
 Test Case 5:
 Input:
 FoRtY TwO
-
 Output:
 Yes",program,"[{""stdin"": ""42\n"", ""expected"": ""Yes"", ""compare"": ""stdout""}, {""stdin"": ""Forty-Two\n"", ""expected"": ""Yes"", ""compare"": ""stdout""}, {""stdin"": ""forty two\n"", ""expected"": ""Yes"", ""compare"": ""stdout""}, {""stdin"": ""50\n"", ""expected"": ""No"", ""compare"": ""stdout""}, {""stdin"": ""FoRtY TwO\n"", ""expected"": ""Yes"", ""compare"": ""stdout""}]"
 2,"implement a program that prompts the user for a greeting. If the greeting starts with “hello”, output $0. If the greeting starts with an “h” (but not “hello”), output $20. Otherwise, output $100. Ignore any leading whitespace in the user’s greeting, and treat the user’s greeting case-insensitively.","Test Case 1:
 Input:
 hello world
-
 Output:
 $0
 
 Test Case 2:
 Input:
 Hola!
-
 Output:
 $20
 
 Test Case 3:
 Input:
 hi there
-
 Output:
 $20
 
 Test Case 4:
 Input:
 Hello Universe
-
 Output:
 $0
 
 Test Case 5:
 Input:
 Greetings
-
 Output:
 $100",program,"[{""stdin"": ""hello world\n"", ""expected"": ""$0"", ""compare"": ""stdout""}, {""stdin"": ""Hola!\n"", ""expected"": ""$20"", ""compare"": ""stdout""}, {""stdin"": ""hi there\n"", ""expected"": ""$20"", ""compare"": ""stdout""}, {""stdin"": ""Hello Universe\n"", ""expected"": ""$0"", ""compare"": ""stdout""}, {""stdin"": ""Greetings\n"", ""expected"": ""$100"", ""compare"": ""stdout""}]"
 3,"implement a program that prompts the user for the name of a file and then outputs that file’s media type if the file’s name ends, case-insensitively, in any of these suffixes:
@@ -80,42 +70,36 @@ If the file’s name ends with some other suffix or has no suffix at all, output
 ","Test Case 1:
 Input:
 image.gif
-
 Output:
 image/gif
 
 Test Case 2:
 Input:
 picture.JPG
-
 Output:
 image/jpeg
 
 Test Case 3:
 Input:
 data.txt
-
 Output:
 text/plain
 
 Test Case 4:
 Input:
 document.PDF
-
 Output:
 application/pdf
 
 Test Case 5:
 Input:
 report.zip
-
 Output:
 application/zip
 
 Test Case 6:
 Input:
 presentation.docx
-
 Output:
 application/octet-stream",program,"[{""stdin"": ""image.gif\n"", ""expected"": ""image/gif"", ""compare"": ""stdout""}, {""stdin"": ""picture.JPG\n"", ""expected"": ""image/jpeg"", ""compare"": ""stdout""}, {""stdin"": ""data.txt\n"", ""expected"": ""text/plain"", ""compare"": ""stdout""}, {""stdin"": ""document.PDF\n"", ""expected"": ""application/pdf"", ""compare"": ""stdout""}, {""stdin"": ""report.zip\n"", ""expected"": ""application/zip"", ""compare"": ""stdout""}, {""stdin"": ""presentation.docx\n"", ""expected"": ""application/octet-stream"", ""compare"": ""stdout""}]"
 4,"implement a program that prompts the user for an arithmetic expression and then calculates and outputs the result as a floating-point value formatted to one decimal place. Assume that the user’s input will be formatted as x y z, with one space between x and y and one space between y and z, wherein:
@@ -126,35 +110,30 @@ z is an integer
 For instance, if the user inputs 1 + 1, your program should output 2.0. Assume that, if y is /, then z will not be 0.","Test Case 1:
 Input:
 2 + 3
-
 Output:
 5.0
 
 Test Case 2:
 Input:
 10 - 5
-
 Output:
 5.0
 
 Test Case 3:
 Input:
 5 * 3
-
 Output:
 15.0
 
 Test Case 4:
 Input:
 10 / 2
-
 Output:
 5.0
 
 Test Case 5:
 Input:
 -2 + 8
-
 Output:
 6.0",program,"[{""stdin"": ""2 + 3\n"", ""expected"": ""5.0"", ""compare"": ""stdout""}, {""stdin"": ""10 - 5\n"", ""expected"": ""5.0"", ""compare"": ""stdout""}, {""stdin"": ""5 * 3\n"", ""expected"": ""15.0"", ""compare"": ""stdout""}, {""stdin"": ""10 / 2\n"", ""expected"": ""5.0"", ""compare"": ""stdout""}, {""stdin"": ""-2 + 8\n"", ""expected"": ""6.0"", ""compare"": ""stdout""}]"
 5,"Suppose that you’re in a country where it’s customary to eat breakfast between 7:00 and 8:00, lunch between 12:00 and 13:00, and dinner between 18:00 and 19:00. Wouldn’t it be nice if you had a program that could tell you what to eat when?
@@ -166,35 +145,30 @@ Structure your program per the below, wherein convert is a function (that can be
 Print exactly ""It's breakfast time!"", ""It's lunch time!"" or ""It's dinner time!"". Define convert(time) and main(), and call main() only under if __name__ == ""__main__"":.","Test Case 1:
 Input:
 7:30
-
 Output:
 It's breakfast time!
 
 Test Case 2:
 Input:
 12:15
-
 Output:
 It's lunch time!
 
 Test Case 3:
 Input:
 19:00
-
 Output:
 It's dinner time!
 
 Test Case 4:
 Input:
 6:45
-
 Output:
 (no output)
 
 Test Case 5:
 Input:
 13:15
-
 Output:
 (no output)",program,"[{""stdin"": ""7:30\n"", ""expected"": ""It's breakfast time!"", ""compare"": ""stdout""}, {""stdin"": ""12:15\n"", ""expected"": ""It's lunch time!"", ""compare"": ""stdout""}, {""stdin"": ""19:00\n"", ""expected"": ""It's dinner time!"", ""compare"": ""stdout""}, {""stdin"": ""6:45\n"", ""expected"": """", ""compare"": ""stdout""}, {""stdin"": ""13:15\n"", ""expected"": """", ""compare"": ""stdout""}]"
 6,"In some languages, it’s common to use camel case (otherwise known as “mixed case”) for variables’ names when those names comprise multiple words, whereby the first letter of the first word is lowercase but the first letter of each subsequent word is uppercase. For instance, whereas a variable for a user’s name might be called name, a variable for a user’s first name might be called firstName, and a variable for a user’s preferred first name (e.g., nickname) might be called preferredFirstName.
@@ -206,35 +180,30 @@ Implement a program that prompts the user for the name of a variable in camel ca
 Print only the snake case name, with no label (e.g. ""first_name"").","Test Case 1:
 Input:
 name
-
 Output:
 name
 
 Test Case 2:
 Input:
 firstName
-
 Output:
 first_name
 
 Test Case 3:
 Input:
 preferredFirstName
-
 Output:
 preferred_first_name
 
 Test Case 4:
 Input:
 someVariableName
-
 Output:
 some_variable_name
 
 Test Case 5:
 Input:
 myCamelCaseString
-
 Output:
 my_camel_case_string",program,"[{""stdin"": ""name\n"", ""expected"": ""name"", ""compare"": ""stdout""}, {""stdin"": ""firstName\n"", ""expected"": ""first_name"", ""compare"": ""stdout""}, {""stdin"": ""preferredFirstName\n"", ""expected"": ""preferred_first_name"", ""compare"": ""stdout""}, {""stdin"": ""someVariableName\n"", ""expected"": ""some_variable_name"", ""compare"": ""stdout""}, {""stdin"": ""myCamelCaseString\n"", ""expected"": ""my_camel_case_string"", ""compare"": ""stdout""}]"
 7,"Suppose that a machine sells bottles of Coca-Cola (Coke) for 50 cents and only accepts coins in these denominations: 25 cents, 10 cents, and 5 cents.
@@ -245,7 +214,6 @@ Show the amount due only as the text of each input() prompt, and once at least 5
 Input:
 25
 25
-
 Output:
 0 cents owed.
 
@@ -254,7 +222,6 @@ Input:
 25
 10
 25
-
 Output:
 10 cents owed.
 
@@ -263,7 +230,6 @@ Input:
 10
 25
 25
-
 Output:
 10 cents owed.
 
@@ -279,7 +245,6 @@ Input:
 5
 5
 10
-
 Output:
 5 cents owed.
 
@@ -288,41 +253,35 @@ Input:
 25
 3
 25
-
 Output:
 0 cents owed.",program,"[{""stdin"": ""25\n25\n"", ""expected"": ""0 cents owed."", ""compare"": ""stdout""}, {""stdin"": ""25\n10\n25\n"", ""expected"": ""10 cents owed."", ""compare"": ""stdout""}, {""stdin"": ""10\n25\n25\n"", ""expected"": ""10 cents owed."", ""compare"": ""stdout""}, {""stdin"": ""5\n5\n5\n5\n5\n5\n5\n5\n5\n10\n"", ""expected"": ""5 cents owed."", ""compare"": ""stdout""}, {""stdin"": ""25\n3\n25\n"", ""expected"": ""0 cents owed."", ""compare"": ""stdout""}]"
 8,"When texting or tweeting, it’s not uncommon to shorten words to save time or space, as by omitting vowels, much like Twitter was originally called twttr. Implement a program that prompts the user for a str of text and then outputs that same text but with all vowels (A, E, I, O, and U) omitted, whether inputted in uppercase or lowercase.","Test Case 1:
 Input:
 Hello, world!
-
 Output:
 Hll, wrld!
 
 Test Case 2:
 Input:
 OpenAI is the best!
-
 Output:
 pn s th bst!
 
 Test Case 3:
 Input:
 I love to code in Python.
-
 Output:
  lv t cd n Pythn.
 
 Test Case 4:
 Input:
 A quick brown fox jumps over the lazy dog.
-
 Output:
  qck brwn fx jmps vr th lzy dg.
 
 Test Case 5:
 Input:
 AEIOU are vowels. aeiou are also vowels.
-
 Output:
  r vwls.  r ls vwls.",program,"[{""stdin"": ""Hello, world!\n"", ""expected"": ""Hll, wrld!"", ""compare"": ""stdout""}, {""stdin"": ""OpenAI is the best!\n"", ""expected"": ""pn s th bst!"", ""compare"": ""stdout""}, {""stdin"": ""I love to code in Python.\n"", ""expected"": "" lv t cd n Pythn."", ""compare"": ""stdout""}, {""stdin"": ""A quick brown fox jumps over the lazy dog.\n"", ""expected"": "" qck brwn fx jmps vr th lzy dg."", ""compare"": ""stdout""}, {""stdin"": ""AEIOU are vowels. aeiou are also vowels.\n"", ""expected"": "" r vwls.  r ls vwls."", ""compare"": ""stdout""}]"
 9,"In Massachusetts, home to Harvard University, it’s possible to request a vanity license plate for your car, with your choice of letters and numbers instead of random ones. Among the requirements, though, are:
@@ -334,35 +293,30 @@ Output:
 Implement a program that prompts the user for a vanity plate and then output Valid if meets all of the requirements or Invalid if it does not. Assume that any letters in the user’s input will be uppercase. Structure your program per the below, wherein is_valid returns True if s meets all requirements and False if it does not. Assume that s will be a str. You’re welcome to implement additional functions for is_valid to call (e.g., one function per requirement).","Test Case 1:
 Input:
 AB1234
-
 Output:
 Valid
 
 Test Case 2:
 Input:
 1AB234
-
 Output:
 Invalid
 
 Test Case 3:
 Input:
 AA
-
 Output:
 Valid
 
 Test Case 4:
 Input:
 A1B234
-
 Output:
 Invalid
 
 Test Case 5:
 Input:
 ABCDEFG
-
 Output:
 Invalid",program,"[{""stdin"": ""AB1234\n"", ""expected"": ""Valid"", ""compare"": ""stdout""}, {""stdin"": ""1AB234\n"", ""expected"": ""Invalid"", ""compare"": ""stdout""}, {""stdin"": ""AA\n"", ""expected"": ""Valid"", ""compare"": ""stdout""}, {""stdin"": ""A1B234\n"", ""expected"": ""Invalid"", ""compare"": ""stdout""}, {""stdin"": ""ABCDEFG\n"", ""expected"": ""Invalid"", ""compare"": ""stdout""}]"
 10,"The U.S. Food & Drug Adminstration (FDA) offers downloadable/printable posters that “show nutrition information for the 20 most frequently consumed raw fruits … in the United States. Retail stores are welcome to download the posters, print, display and/or distribute them to consumers in close proximity to the relevant foods in the stores.”
@@ -372,35 +326,30 @@ Implement a program that prompts consumers users to input a fruit (case-insensit
 Print exactly ""<calories> calories"" (e.g. ""130 calories"") and nothing for any other input. The poster values are: apple 130, avocado 50, banana 110, cantaloupe 50, grapefruit 60, grapes 90, honeydew melon 50, kiwifruit 90, lemon 15, lime 20, nectarine 60, orange 80, peach 60, pear 100, pineapple 50, plums 70, strawberries 50, sweet cherries 100, tangerine 50, watermelon 80.","Test Case 1:
 Input:
 Apple
-
 Output:
 130 calories
 
 Test Case 2:
 Input:
 Banana
-
 Output:
 110 calories
 
 Test Case 3:
 Input:
 Strawberries
-
 Output:
 50 calories
 
 Test Case 4:
 Input:
 Pineapple
-
 Output:
 50 calories
 
 Test Case 5:
 Input:
 Grapes
-
 Output:
 90 calories",program,"[{""stdin"": ""Apple\n"", ""expected"": ""130 calories"", ""compare"": ""stdout""}, {""stdin"": ""Banana\n"", ""expected"": ""110 calories"", ""compare"": ""stdout""}, {""stdin"": ""Strawberries\n"", ""expected"": ""50 calories"", ""compare"": ""stdout""}, {""stdin"": ""Pineapple\n"", ""expected"": ""50 calories"", ""compare"": ""stdout""}, {""stdin"": ""Grapes\n"", ""expected"": ""90 calories"", ""compare"": ""stdout""}]"
 11,"Fuel gauges indicate, often with fractions, just how much fuel is in a tank. For instance 1/4 indicates that a tank is 25% full, 1/2 indicates that a tank is 50% full, and 3/4 indicates that a tank is 75% full.
@@ -410,35 +359,30 @@ implement a program that prompts the user for a fraction, formatted as X/Y, wher
 If, though, X or Y is not an integer, X is greater than Y, or Y is 0, instead prompt the user again. (It is not necessary for Y to be 4.) Be sure to catch any exceptions like ValueError or ZeroDivisionError.","Test Case 1:
 Input:
 1/4
-
 Output:
 25%
 
 Test Case 2:
 Input:
 1/2
-
 Output:
 50%
 
 Test Case 3:
 Input:
 3/4
-
 Output:
 75%
 
 Test Case 4:
 Input:
 1/100
-
 Output:
 E
 
 Test Case 5:
 Input:
 99/100
-
 Output:
 F",program,"[{""stdin"": ""1/4\n"", ""expected"": ""25%"", ""compare"": ""stdout""}, {""stdin"": ""1/2\n"", ""expected"": ""50%"", ""compare"": ""stdout""}, {""stdin"": ""3/4\n"", ""expected"": ""75%"", ""compare"": ""stdout""}, {""stdin"": ""1/100\n"", ""expected"": ""E"", ""compare"": ""stdout""}, {""stdin"": ""99/100\n"", ""expected"": ""F"", ""compare"": ""stdout""}]"
 12,"One of the most popular places to eat in Harvard Square is Felipe’s Taqueria, which offers a menu of entrees, per the dict below, wherein the value of each key is a price in dollars:
@@ -460,7 +404,6 @@ Print only the total on each line, with no label (e.g. ""$4.00"").","Test Case 1
 Input:
 Baja Taco
 Burrito
-
 Output:
 $4.00
 $11.50
@@ -470,7 +413,6 @@ Input:
 Super Burrito
 Taco
 Bowl
-
 Output:
 $8.50
 $11.50
@@ -481,7 +423,6 @@ Input:
 Nachos
 Quesadilla
 Tortilla Salad
-
 Output:
 $11.00
 $19.50
@@ -490,7 +431,6 @@ $27.50
 Test Case 4:
 Input:
 Pasta
-
 Output:
 (no output)
 
@@ -499,7 +439,6 @@ Input:
 Taco
 taco
 TACO
-
 Output:
 $3.00
 $6.00
@@ -512,7 +451,6 @@ Milk
 Eggs
 Bread
 Bread
-
 Output:
 2 BREAD
 1 EGGS
@@ -525,7 +463,6 @@ Bananas
 Cereal
 Bananas
 cereal
-
 Output:
 1 APPLES
 2 BANANAS
@@ -538,7 +475,6 @@ Tea
 Coffee
 coffee
 COFFEE
-
 Output:
 4 COFFEE
 1 TEA
@@ -551,7 +487,6 @@ Potatoes
 potatoes
 POTATOES
 Potatoes
-
 Output:
 5 POTATOES
 1 TOMATOES
@@ -566,7 +501,6 @@ Cheese
 Ham
 Cheese
 Ham
-
 Output:
 4 CHEESE
 4 HAM",program,"[{""stdin"": ""Milk\nEggs\nBread\nBread\n"", ""expected"": ""2 BREAD\n1 EGGS\n1 MILK"", ""compare"": ""stdout""}, {""stdin"": ""Apples\nBananas\nCereal\nBananas\ncereal\n"", ""expected"": ""1 APPLES\n2 BANANAS\n2 CEREAL"", ""compare"": ""stdout""}, {""stdin"": ""Coffee\nTea\nCoffee\ncoffee\nCOFFEE\n"", ""expected"": ""4 COFFEE\n1 TEA"", ""compare"": ""stdout""}, {""stdin"": ""Potatoes\nTomatoes\nPotatoes\npotatoes\nPOTATOES\nPotatoes\n"", ""expected"": ""5 POTATOES\n1 TOMATOES"", ""compare"": ""stdout""}, {""stdin"": ""Cheese\nHam\nCheese\nHam\nCheese\nHam\nCheese\nHam\n"", ""expected"": ""4 CHEESE\n4 HAM"", ""compare"": ""stdout""}]"
@@ -593,35 +527,30 @@ In a file called outdated.py, implement a program that prompts the user for a da
 Then output that same date in YYYY-MM-DD format. If the user’s input is not a valid date in either format, prompt the user again. Assume that every month has no more than 31 days; no need to validate whether a month has 28, 29, 30, or 31 days.","Test Case 1:
 Input:
 9/8/1636
-
 Output:
 1636-09-08
 
 Test Case 2:
 Input:
 September 8, 1636
-
 Output:
 1636-09-08
 
 Test Case 3:
 Input:
 12/25/2023
-
 Output:
 2023-12-25
 
 Test Case 4:
 Input:
 December 25, 2023
-
 Output:
 2023-12-25
 
 Test Case 5:
 Input:
 2/29/2000
-
 Output:
 2000-02-29",program,"[{""stdin"": ""9/8/1636\n"", ""expected"": ""1636-09-08"", ""compare"": ""stdout""}, {""stdin"": ""September 8, 1636\n"", ""expected"": ""1636-09-08"", ""compare"": ""stdout""}, {""stdin"": ""12/25/2023\n"", ""expected"": ""2023-12-25"", ""compare"": ""stdout""}, {""stdin"": ""December 25, 2023\n"", ""expected"": ""2023-12-25"", ""compare"": ""stdout""}, {""stdin"": ""2/29/2000\n"", ""expected"": ""2000-02-29"", ""compare"": ""stdout""}]"
 15,"Because emoji aren’t quite as easy to type as text, at least on laptops and desktops, some programs support “codes,” whereby you can type, for instance, :thumbs_up:, which will be automatically converted to 👍. Some programs additionally support aliases, whereby you can more succinctly type, for instance, :thumbsup:, which will also be automatically converted to 👍.
@@ -633,35 +562,30 @@ Implement a program that prompts the user for a str in English and then outputs 
 When a name is both a code and an alias (e.g. :umbrella:), use the alias's emoji, as the emoji package does with emojize(text, language=""alias"").","Test Case 1:
 Input:
 I am happy today :thumbs_up:
-
 Output:
 I am happy today 👍
 
 Test Case 2:
 Input:
 It's raining :umbrella:
-
 Output:
 It's raining ☔
 
 Test Case 3:
 Input:
 Having pizza for dinner :pizza:
-
 Output:
 Having pizza for dinner 🍕
 
 Test Case 4:
 Input:
 Going for a run :runner:
-
 Output:
 Going for a run 🏃
 
 Test Case 5:
 Input:
 I love my cat :cat:
-
 Output:
 I love my cat 🐱",program,"[{""stdin"": ""I am happy today :thumbs_up:\n"", ""expected"": ""I am happy today 👍"", ""compare"": ""stdout""}, {""stdin"": ""It's raining :umbrella:\n"", ""expected"": ""It's raining ☔"", ""compare"": ""stdout""}, {""stdin"": ""Having pizza for dinner :pizza:\n"", ""expected"": ""Having pizza for dinner 🍕"", ""compare"": ""stdout""}, {""stdin"": ""Going for a run :runner:\n"", ""expected"": ""Going for a run 🏃"", ""compare"": ""stdout""}, {""stdin"": ""I love my cat :cat:\n"", ""expected"": ""I love my cat 🐱"", ""compare"": ""stdout""}]"
 16,"In The Sound of Music, there’s a song sung largely in English, So Long, Farewell, with these lyrics, wherein “adieu” means “goodbye” in French:
@@ -687,7 +611,6 @@ Adieu, adieu, to Liesl, Friedrich, Louisa, Kurt, Brigitta, and Marta
 Adieu, adieu, to Liesl, Friedrich, Louisa, Kurt, Brigitta, Marta, and Gretl","Test Case 1:
 Input:
 John
-
 Output:
 Adieu, adieu, to John
 
@@ -695,7 +618,6 @@ Test Case 2:
 Input:
 John
 Doe
-
 Output:
 Adieu, adieu, to John and Doe
 
@@ -704,7 +626,6 @@ Input:
 John
 Doe
 Jane
-
 Output:
 Adieu, adieu, to John, Doe, and Jane
 
@@ -714,7 +635,6 @@ John
 Doe
 Jane
 Smith
-
 Output:
 Adieu, adieu, to John, Doe, Jane, and Smith
 
@@ -725,7 +645,6 @@ Doe
 Jane
 Smith
 Alice
-
 Output:
 Adieu, adieu, to John, Doe, Jane, Smith, and Alice",program,"[{""stdin"": ""John\n"", ""expected"": ""Adieu, adieu, to John"", ""compare"": ""stdout""}, {""stdin"": ""John\nDoe\n"", ""expected"": ""Adieu, adieu, to John and Doe"", ""compare"": ""stdout""}, {""stdin"": ""John\nDoe\nJane\n"", ""expected"": ""Adieu, adieu, to John, Doe, and Jane"", ""compare"": ""stdout""}, {""stdin"": ""John\nDoe\nJane\nSmith\n"", ""expected"": ""Adieu, adieu, to John, Doe, Jane, and Smith"", ""compare"": ""stdout""}, {""stdin"": ""John\nDoe\nJane\nSmith\nAlice\n"", ""expected"": ""Adieu, adieu, to John, Doe, Jane, Smith, and Alice"", ""compare"": ""stdout""}]"
 17,"I’m thinking of a number between 1 and 100…
@@ -753,7 +672,6 @@ Input:
 5
 7
 10
-
 Output:
 Too small!
 Too small!
@@ -770,7 +688,6 @@ Input:
 25
 15
 20
-
 Output:
 Too large!
 Too small!
@@ -787,7 +704,6 @@ Input:
 60
 45
 50
-
 Output:
 Too large!
 Too small!
@@ -804,7 +720,6 @@ Input:
 150
 90
 100
-
 Output:
 Too large!
 Too small!
@@ -821,7 +736,6 @@ Input:
 35
 25
 30
-
 Output:
 Too large!
 Too small!
@@ -865,7 +779,6 @@ Input:
 five
 -1
 2
-
 Returns:
 2
 
@@ -916,7 +829,6 @@ _fake_requests.exceptions = types.SimpleNamespace(RequestException=RequestExcept
 sys.modules['requests'] = _fake_requests
 Input:
 1
-
 Output:
 The current cost of 1 Bitcoin(s) is $29,385.3229
 
@@ -938,7 +850,6 @@ _fake_requests.exceptions = types.SimpleNamespace(RequestException=RequestExcept
 sys.modules['requests'] = _fake_requests
 Input:
 2
-
 Output:
 The current cost of 2 Bitcoin(s) is $58,770.6458
 
@@ -960,7 +871,6 @@ _fake_requests.exceptions = types.SimpleNamespace(RequestException=RequestExcept
 sys.modules['requests'] = _fake_requests
 Input:
 0.5
-
 Output:
 The current cost of 0.5 Bitcoin(s) is $14,692.6614
 
@@ -982,7 +892,6 @@ _fake_requests.exceptions = types.SimpleNamespace(RequestException=RequestExcept
 sys.modules['requests'] = _fake_requests
 Input:
 10
-
 Output:
 The current cost of 10 Bitcoin(s) is $293,853.2290
 
@@ -1004,7 +913,6 @@ _fake_requests.exceptions = types.SimpleNamespace(RequestException=RequestExcept
 sys.modules['requests'] = _fake_requests
 Input:
 abc
-
 Output:
 Error: The input cannot be converted to a float.",program,"[{""stdin"": ""1\n"", ""expected"": ""The current cost of 1 Bitcoin(s) is $29,385.3229"", ""compare"": ""stdout"", ""setup"": ""import sys, types\n_fake_requests = types.ModuleType('requests')\nclass _FakeResponse:\n    status_code = 200\n    def json(self):\n        return {'bpi': {'USD': {'rate_float': 29385.3229}}}\n    def raise_for_status(self):\n        pass\nclass RequestException(Exception):\n    pass\n_fake_requests.get = lambda *args, **kwargs: _FakeResponse()\n_fake_requests.RequestException = RequestException\n_fake_requests.exceptions = types.SimpleNamespace(RequestException=RequestException)\nsys.modules['requests'] = _fake_requests""}, {""stdin"": ""2\n"", ""expected"": ""The current cost of 2 Bitcoin(s) is $58,770.6458"", ""compare"": ""stdout"", ""setup"": ""import sys, types\n_fake_requests = types.ModuleType('requests')\nclass _FakeResponse:\n    status_code = 200\n    def json(self):\n        return {'bpi': {'USD': {'rate_float': 29385.3229}}}\n    def raise_for_status(self):\n        pass\nclass RequestException(Exception):\n    pass\n_fake_requests.get = lambda *args, **kwargs: _FakeResponse()\n_fake_requests.RequestException = RequestException\n_fake_requests.exceptions = types.SimpleNamespace(RequestException=RequestException)\nsys.modules['requests'] = _fake_requests""}, {""stdin"": ""0.5\n"", ""expected"": ""The current cost of 0.5 Bitcoin(s) is $14,692.6614"", ""compare"": ""stdout"", ""setup"": ""import sys, types\n_fake_requests = types.ModuleType('requests')\nclass _FakeResponse:\n    status_code = 200\n    def json(self):\n        return {'bpi': {'USD': {'rate_float': 29385.3229}}}\n    def raise_for_status(self):\n        pass\nclass RequestException(Exception):\n    pass\n_fake_requests.get = lambda *args, **kwargs: _FakeResponse()\n_fake_requests.RequestException = RequestException\n_fake_requests.exceptions = types.SimpleNamespace(RequestException=RequestException)\nsys.modules['requests'] = _fake_requests""}, {""stdin"": ""10\n"", ""expected"": ""The current cost of 10 Bitcoin(s) is $293,853.2290"", ""compare"": ""stdout"", ""setup"": ""import sys, types\n_fake_requests = types.ModuleType('requests')\nclass _FakeResponse:\n    status_code = 200\n    def json(self):\n        return {'bpi': {'USD': {'rate_float': 29385.3229}}}\n    def raise_for_status(self):\n        pass\nclass RequestException(Exception):\n    pass\n_fake_requests.get = lambda *args, **kwargs: _FakeResponse()\n_fake_requests.RequestException = RequestException\n_fake_requests.exceptions = types.SimpleNamespace(RequestException=RequestException)\nsys.modules['requests'] = _fake_requests""}, {""stdin"": ""abc\n"", ""expected"": ""Error: The input cannot be converted to a float."", ""compare"": ""stdout"", ""setup"": ""import sys, types\n_fake_requests = types.ModuleType('requests')\nclass _FakeResponse:\n    status_code = 200\n    def json(self):\n        return {'bpi': {'USD': {'rate_float': 29385.3229}}}\n    def raise_for_status(self):\n        pass\nclass RequestException(Exception):\n    pass\n_fake_requests.get = lambda *args, **kwargs: _FakeResponse()\n_fake_requests.RequestException = RequestException\n_fake_requests.exceptions = types.SimpleNamespace(RequestException=RequestException)\nsys.modules['requests'] = _fake_requests""}]"
 20,"implement Setting up my twttr from Problem Set 2, restructuring your code per the below, wherein shorten expects a str as input and returns that same str but with all vowels (A, E, I, O, and U) omitted, whether inputted in uppercase or lowercase.
@@ -1050,35 +958,30 @@ In season 7, episode 24 of Seinfeld, Kramer visits a bank that promises to give 
 implement a program that prompts the user for a greeting. If the greeting starts with “hello”, output $0. If the greeting starts with an “h” (but not “hello”), output $20. Otherwise, output $100. Ignore any leading whitespace in the user’s greeting, and treat the user’s greeting case-insensitively.","Test Case 1:
 Input:
 Hello, World!
-
 Output:
 $0
 
 Test Case 2:
 Input:
 hi there
-
 Output:
 $20
 
 Test Case 3:
 Input:
 Hey, how are you?
-
 Output:
 $20
 
 Test Case 4:
 Input:
 Good morning
-
 Output:
 $100
 
 Test Case 5:
 Input:
 HELLO
-
 Output:
 $0",program,"[{""stdin"": ""Hello, World!\n"", ""expected"": ""$0"", ""compare"": ""stdout""}, {""stdin"": ""hi there\n"", ""expected"": ""$20"", ""compare"": ""stdout""}, {""stdin"": ""Hey, how are you?\n"", ""expected"": ""$20"", ""compare"": ""stdout""}, {""stdin"": ""Good morning\n"", ""expected"": ""$100"", ""compare"": ""stdout""}, {""stdin"": ""HELLO\n"", ""expected"": ""$0"", ""compare"": ""stdout""}]"
 22,"implement Vanity Plates from Problem Set 2, restructuring your code per the below, wherein is_valid still expects a str as input and returns True if that str meets all requirements and False if it does not, but main is only called if the value of __name__ is ""__main__"":
@@ -1108,35 +1011,30 @@ def is_valid(s):
 main()","Test Case 1:
 Input:
 AB1234
-
 Output:
 Valid
 
 Test Case 2:
 Input:
 A1234
-
 Output:
 Invalid
 
 Test Case 3:
 Input:
 ABCD12
-
 Output:
 Valid
 
 Test Case 4:
 Input:
 AB12CD
-
 Output:
 Invalid
 
 Test Case 5:
 Input:
 ABCD123
-
 Output:
 Invalid",program,"[{""stdin"": ""AB1234\n"", ""expected"": ""Valid"", ""compare"": ""stdout""}, {""stdin"": ""A1234\n"", ""expected"": ""Invalid"", ""compare"": ""stdout""}, {""stdin"": ""ABCD12\n"", ""expected"": ""Valid"", ""compare"": ""stdout""}, {""stdin"": ""AB12CD\n"", ""expected"": ""Invalid"", ""compare"": ""stdout""}, {""stdin"": ""ABCD123\n"", ""expected"": ""Invalid"", ""compare"": ""stdout""}]"
 23,"implement Fuel Gauge from Problem Set 3, restructuring your code per the below, wherein:
@@ -1228,35 +1126,30 @@ Suppose that you’d like to extract the URLs of YouTube videos that are embedde
 Implement a program that prompts the user for one line of HTML containing such an iframe and prints the corresponding https://youtu.be/ URL.","Test Case 1:
 Input:
 <iframe src=""https://www.youtube.com/embed/xvFZjo5PgG0""></iframe>
-
 Output:
 https://youtu.be/xvFZjo5PgG0
 
 Test Case 2:
 Input:
 <iframe src=""https://www.youtube.com/embed/dQw4w9WgXcQ""></iframe>
-
 Output:
 https://youtu.be/dQw4w9WgXcQ
 
 Test Case 3:
 Input:
 <iframe src=""https://www.youtube.com/embed/3tmd-ClpJxA""></iframe>
-
 Output:
 https://youtu.be/3tmd-ClpJxA
 
 Test Case 4:
 Input:
 <iframe src=""https://www.youtube.com/embed/ktvTqknDobU""></iframe>
-
 Output:
 https://youtu.be/ktvTqknDobU
 
 Test Case 5:
 Input:
 <iframe src=""https://www.youtube.com/embed/YQHsXMglC9A""></iframe>
-
 Output:
 https://youtu.be/YQHsXMglC9A",program,"[{""stdin"": ""<iframe src=\""https://www.youtube.com/embed/xvFZjo5PgG0\""></iframe>\n"", ""expected"": ""https://youtu.be/xvFZjo5PgG0"", ""compare"": ""stdout""}, {""stdin"": ""<iframe src=\""https://www.youtube.com/embed/dQw4w9WgXcQ\""></iframe>\n"", ""expected"": ""https://youtu.be/dQw4w9WgXcQ"", ""compare"": ""stdout""}, {""stdin"": ""<iframe src=\""https://www.youtube.com/embed/3tmd-ClpJxA\""></iframe>\n"", ""expected"": ""https://youtu.be/3tmd-ClpJxA"", ""compare"": ""stdout""}, {""stdin"": ""<iframe src=\""https://www.youtube.com/embed/ktvTqknDobU\""></iframe>\n"", ""expected"": ""https://youtu.be/ktvTqknDobU"", ""compare"": ""stdout""}, {""stdin"": ""<iframe src=\""https://www.youtube.com/embed/YQHsXMglC9A\""></iframe>\n"", ""expected"": ""https://youtu.be/YQHsXMglC9A"", ""compare"": ""stdout""}]"
 26,"Whereas most countries use a 24-hour clock, the United States tends to use a 12-hour clock. Accordingly, instead of “09:00 to 17:00”, many Americans would say they work “9:00 AM to 5:00 PM” (or “9 AM to 5 PM”), wherein “AM” is an abbreviation for “ante meridiem” and “PM” is an abbreviation for “post meridiem”, wherein “meridiem” means midday (i.e., noon).
@@ -1374,7 +1267,6 @@ _fake_validators.ValidationError = ValidationError
 sys.modules['validators'] = _fake_validators
 Input:
 john.doe@example.com
-
 Output:
 Valid
 
@@ -1392,7 +1284,6 @@ _fake_validators.ValidationError = ValidationError
 sys.modules['validators'] = _fake_validators
 Input:
 john.doe@example
-
 Output:
 Invalid
 
@@ -1410,7 +1301,6 @@ _fake_validators.ValidationError = ValidationError
 sys.modules['validators'] = _fake_validators
 Input:
 john.doe@.com
-
 Output:
 Invalid
 
@@ -1428,7 +1318,6 @@ _fake_validators.ValidationError = ValidationError
 sys.modules['validators'] = _fake_validators
 Input:
 john.doe@exa_mple.com
-
 Output:
 Invalid
 
@@ -1446,7 +1335,6 @@ _fake_validators.ValidationError = ValidationError
 sys.modules['validators'] = _fake_validators
 Input:
 john.doe@exa mple.com
-
 Output:
 Invalid",program,"[{""stdin"": ""john.doe@example.com\n"", ""expected"": ""Valid"", ""compare"": ""stdout"", ""setup"": ""import sys, types, re as _re\n_fake_validators = types.ModuleType('validators')\nclass ValidationError(Exception):\n    pass\ndef _email(value, *args, **kwargs):\n    pattern = r\""[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\\.)+[A-Za-z]{2,63}\""\n    return _re.fullmatch(pattern, value or '') is not None\n_fake_validators.email = _email\n_fake_validators.ValidationError = ValidationError\nsys.modules['validators'] = _fake_validators""}, {""stdin"": ""john.doe@example\n"", ""expected"": ""Invalid"", ""compare"": ""stdout"", ""setup"": ""import sys, types, re as _re\n_fake_validators = types.ModuleType('validators')\nclass ValidationError(Exception):\n    pass\ndef _email(value, *args, **kwargs):\n    pattern = r\""[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\\.)+[A-Za-z]{2,63}\""\n    return _re.fullmatch(pattern, value or '') is not None\n_fake_validators.email = _email\n_fake_validators.ValidationError = ValidationError\nsys.modules['validators'] = _fake_validators""}, {""stdin"": ""john.doe@.com\n"", ""expected"": ""Invalid"", ""compare"": ""stdout"", ""setup"": ""import sys, types, re as _re\n_fake_validators = types.ModuleType('validators')\nclass ValidationError(Exception):\n    pass\ndef _email(value, *args, **kwargs):\n    pattern = r\""[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\\.)+[A-Za-z]{2,63}\""\n    return _re.fullmatch(pattern, value or '') is not None\n_fake_validators.email = _email\n_fake_validators.ValidationError = ValidationError\nsys.modules['validators'] = _fake_validators""}, {""stdin"": ""john.doe@exa_mple.com\n"", ""expected"": ""Invalid"", ""compare"": ""stdout"", ""setup"": ""import sys, types, re as _re\n_fake_validators = types.ModuleType('validators')\nclass ValidationError(Exception):\n    pass\ndef _email(value, *args, **kwargs):\n    pattern = r\""[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\\.)+[A-Za-z]{2,63}\""\n    return _re.fullmatch(pattern, value or '') is not None\n_fake_validators.email = _email\n_fake_validators.ValidationError = ValidationError\nsys.modules['validators'] = _fake_validators""}, {""stdin"": ""john.doe@exa mple.com\n"", ""expected"": ""Invalid"", ""compare"": ""stdout"", ""setup"": ""import sys, types, re as _re\n_fake_validators = types.ModuleType('validators')\nclass ValidationError(Exception):\n    pass\ndef _email(value, *args, **kwargs):\n    pattern = r\""[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\\.)+[A-Za-z]{2,63}\""\n    return _re.fullmatch(pattern, value or '') is not None\n_fake_validators.email = _email\n_fake_validators.ValidationError = ValidationError\nsys.modules['validators'] = _fake_validators""}]"
 29,"Assuming there are 365 days in a year, there are 525600 minutes in that same year (because there are 24 hours in a day and 60 minutes in an hour). But how many minutes are there in two or more years? Well, it depends on how many of those are leap years with 366 days, per the Gregorian calendar, as some of them could have 1440 additional minutes. In fact, how many minutes has it been since you were born? Well, that, too, depends on how many leap years there have been since! There is an algorithm for such, but let’s not reinvent that wheel. Let’s use a library instead. Fortunately, Python comes with a datetime module that has a class called date that can help, per docs.python.org/3/library/datetime.html#date-objects.
@@ -1457,7 +1345,6 @@ Print the minutes in English words with only the first letter capitalized, comma
 Date: 2023-07-31
 Input:
 2000-01-01
-
 Output:
 Twelve million, four hundred one thousand, two hundred eighty minutes
 
@@ -1465,7 +1352,6 @@ Test Case 2:
 Date: 2023-07-31
 Input:
 1990-07-15
-
 Output:
 Seventeen million, three hundred seventy-nine thousand, three hundred sixty minutes
 
@@ -1473,7 +1359,6 @@ Test Case 3:
 Date: 2023-07-31
 Input:
 2023-07-31
-
 Output:
 Zero minutes
 
@@ -1481,7 +1366,6 @@ Test Case 4:
 Date: 2023-07-31
 Input:
 1985-12-25
-
 Output:
 Nineteen million, seven hundred seventy-four thousand, eighty minutes
 
@@ -1489,7 +1373,6 @@ Test Case 5:
 Date: 2023-07-31
 Input:
 1970-01-01
-
 Output:
 Twenty-eight million, one hundred seventy-nine thousand, three hundred sixty minutes",program,"[{""stdin"": ""2000-01-01\n"", ""expected"": ""Twelve million, four hundred one thousand, two hundred eighty minutes"", ""compare"": ""stdout"", ""today"": ""2023-07-31""}, {""stdin"": ""1990-07-15\n"", ""expected"": ""Seventeen million, three hundred seventy-nine thousand, three hundred sixty minutes"", ""compare"": ""stdout"", ""today"": ""2023-07-31""}, {""stdin"": ""2023-07-31\n"", ""expected"": ""Zero minutes"", ""compare"": ""stdout"", ""today"": ""2023-07-31""}, {""stdin"": ""1985-12-25\n"", ""expected"": ""Nineteen million, seven hundred seventy-four thousand, eighty minutes"", ""compare"": ""stdout"", ""today"": ""2023-07-31""}, {""stdin"": ""1970-01-01\n"", ""expected"": ""Twenty-eight million, one hundred seventy-nine thousand, three hundred sixty minutes"", ""compare"": ""stdout"", ""today"": ""2023-07-31""}]"
 30,Write a program that uses a print function to say 'hello world' as shown in 'Desired Output'.,"Test Case 1:
@@ -1526,35 +1409,30 @@ hello world",program,"[{""stdin"": """", ""expected"": ""hello world"", ""compar
 Print exactly ""Hello, "" followed by the name.","Test Case 1:
 Input:
 John
-
 Output:
 Hello, John
 
 Test Case 2:
 Input:
 Alice
-
 Output:
 Hello, Alice
 
 Test Case 3:
 Input:
 Bob
-
 Output:
 Hello, Bob
 
 Test Case 4:
 Input:
 Charlie
-
 Output:
 Hello, Charlie
 
 Test Case 5:
 Input:
 David
-
 Output:
 Hello, David",program,"[{""stdin"": ""John\n"", ""expected"": ""Hello, John"", ""compare"": ""stdout""}, {""stdin"": ""Alice\n"", ""expected"": ""Hello, Alice"", ""compare"": ""stdout""}, {""stdin"": ""Bob\n"", ""expected"": ""Hello, Bob"", ""compare"": ""stdout""}, {""stdin"": ""Charlie\n"", ""expected"": ""Hello, Charlie"", ""compare"": ""stdout""}, {""stdin"": ""David\n"", ""expected"": ""Hello, David"", ""compare"": ""stdout""}]"
 32,"Write a program to prompt the user for hours and rate per hour using input to compute gross pay. Use 35 hours and a rate of 2.75 per hour to test the program (the pay should be 96.25). You should use input to read a string and float() to convert the string to a number. Do not worry about error checking or bad user data.
@@ -1563,7 +1441,6 @@ Read the hours, then the rate, each on its own line, and print ""Gross Pay = "" 
 Input:
 35
 2.75
-
 Output:
 Gross Pay = 96.25
 
@@ -1571,7 +1448,6 @@ Test Case 2:
 Input:
 40
 10
-
 Output:
 Gross Pay = 400
 
@@ -1579,7 +1455,6 @@ Test Case 3:
 Input:
 50
 20
-
 Output:
 Gross Pay = 1000
 
@@ -1587,7 +1462,6 @@ Test Case 4:
 Input:
 0
 100
-
 Output:
 Gross Pay = 0
 
@@ -1595,7 +1469,6 @@ Test Case 5:
 Input:
 100
 0
-
 Output:
 Gross Pay = 0",program,"[{""stdin"": ""35\n2.75\n"", ""expected"": ""Gross Pay = 96.25"", ""compare"": ""stdout""}, {""stdin"": ""40\n10\n"", ""expected"": ""Gross Pay = 400"", ""compare"": ""stdout""}, {""stdin"": ""50\n20\n"", ""expected"": ""Gross Pay = 1000"", ""compare"": ""stdout""}, {""stdin"": ""0\n100\n"", ""expected"": ""Gross Pay = 0"", ""compare"": ""stdout""}, {""stdin"": ""100\n0\n"", ""expected"": ""Gross Pay = 0"", ""compare"": ""stdout""}]"
 33,"Write a program to prompt the user for hours and rate per hour using input to compute gross pay. Pay the hourly rate for the hours up to 40 and 1.5 times the hourly rate for all hours worked above 40 hours. Use 45 hours and a rate of 10.50 per hour to test the program (the pay should be 498.75). You should use input to read a string and float() to convert the string to a number. Do not worry about error checking the user input - assume the user types numbers properly.
@@ -1604,7 +1477,6 @@ Read the hours, then the rate, each on its own line, and print ""Gross Pay = "" 
 Input:
 45
 10.50
-
 Output:
 Gross Pay = 498.75
 
@@ -1612,7 +1484,6 @@ Test Case 2:
 Input:
 40
 10
-
 Output:
 Gross Pay = 400.00
 
@@ -1620,7 +1491,6 @@ Test Case 3:
 Input:
 50
 20
-
 Output:
 Gross Pay = 1100.00
 
@@ -1628,7 +1498,6 @@ Test Case 4:
 Input:
 30
 100
-
 Output:
 Gross Pay = 3000.00
 
@@ -1636,7 +1505,6 @@ Test Case 5:
 Input:
 60
 10
-
 Output:
 Gross Pay = 700.00",program,"[{""stdin"": ""45\n10.50\n"", ""expected"": ""Gross Pay = 498.75"", ""compare"": ""stdout""}, {""stdin"": ""40\n10\n"", ""expected"": ""Gross Pay = 400.00"", ""compare"": ""stdout""}, {""stdin"": ""50\n20\n"", ""expected"": ""Gross Pay = 1100.00"", ""compare"": ""stdout""}, {""stdin"": ""30\n100\n"", ""expected"": ""Gross Pay = 3000.00"", ""compare"": ""stdout""}, {""stdin"": ""60\n10\n"", ""expected"": ""Gross Pay = 700.00"", ""compare"": ""stdout""}]"
 34,"Write a program to prompt for a score between 0.0 and 1.0. If the score is out of range, print an error. If the score is between 0.0 and 1.0, print a grade using the following table:
@@ -1651,35 +1519,30 @@ If the user enters a value out of range, print a suitable error message and exit
 Print only the grade letter, and for a score outside 0.0 to 1.0 print exactly ""Error: Score out of range. Please enter a value between 0.0 and 1.0"".","Test Case 1:
 Input:
 0.85
-
 Output:
 B
 
 Test Case 2:
 Input:
 0.95
-
 Output:
 A
 
 Test Case 3:
 Input:
 0.75
-
 Output:
 C
 
 Test Case 4:
 Input:
 1.2
-
 Output:
 Error: Score out of range. Please enter a value between 0.0 and 1.0
 
 Test Case 5:
 Input:
 -0.5
-
 Output:
 Error: Score out of range. Please enter a value between 0.0 and 1.0",program,"[{""stdin"": ""0.85\n"", ""expected"": ""B"", ""compare"": ""stdout""}, {""stdin"": ""0.95\n"", ""expected"": ""A"", ""compare"": ""stdout""}, {""stdin"": ""0.75\n"", ""expected"": ""C"", ""compare"": ""stdout""}, {""stdin"": ""1.2\n"", ""expected"": ""Error: Score out of range. Please enter a value between 0.0 and 1.0"", ""compare"": ""stdout""}, {""stdin"": ""-0.5\n"", ""expected"": ""Error: Score out of range. Please enter a value between 0.0 and 1.0"", ""compare"": ""stdout""}]"
 35,"Write a program to prompt the user for hours and rate per hour using input to compute gross pay. Pay should be the normal rate for hours up to 40 and time-and-a-half for the hourly rate for all hours worked above 40 hours. Put the logic to do the computation of pay in a function called computepay() and use the function to do the computation. The function should return a value. Use 45 hours and a rate of 10.50 per hour to test the program (the pay should be 498.75). You should use input to read a string and float() to convert the string to a number. Do not worry about error checking the user input unless you want to - you can assume the user types numbers properly. Do not name your variable sum or use the sum() function.
@@ -1688,7 +1551,6 @@ Read the hours, then the rate, each on its own line, and print ""Gross Pay = "" 
 Input:
 45
 10.50
-
 Output:
 Gross Pay = 498.75
 
@@ -1696,7 +1558,6 @@ Test Case 2:
 Input:
 40
 8.75
-
 Output:
 Gross Pay = 350.0
 
@@ -1704,7 +1565,6 @@ Test Case 3:
 Input:
 50
 12.0
-
 Output:
 Gross Pay = 660.0
 
@@ -1712,7 +1572,6 @@ Test Case 4:
 Input:
 38
 9.25
-
 Output:
 Gross Pay = 351.5
 
@@ -1720,7 +1579,6 @@ Test Case 5:
 Input:
 55
 11.50
-
 Output:
 Gross Pay = 718.75",program,"[{""stdin"": ""45\n10.50\n"", ""expected"": ""Gross Pay = 498.75"", ""compare"": ""stdout""}, {""stdin"": ""40\n8.75\n"", ""expected"": ""Gross Pay = 350.0"", ""compare"": ""stdout""}, {""stdin"": ""50\n12.0\n"", ""expected"": ""Gross Pay = 660.0"", ""compare"": ""stdout""}, {""stdin"": ""38\n9.25\n"", ""expected"": ""Gross Pay = 351.5"", ""compare"": ""stdout""}, {""stdin"": ""55\n11.50\n"", ""expected"": ""Gross Pay = 718.75"", ""compare"": ""stdout""}]"
 36,"Write a program that repeatedly prompts a user for integer numbers until the user enters 'done'. Once 'done' is entered, print out the largest and smallest of the numbers. If the user enters anything other than a valid number catch it with a try/except and put out an appropriate message and ignore the number.
@@ -1733,7 +1591,6 @@ Input:
 1
 6
 done
-
 Output:
 Largest number: 8, Smallest number: 1
 
@@ -1743,7 +1600,6 @@ Input:
 12
 15
 done
-
 Output:
 Largest number: 15, Smallest number: 10
 
@@ -1755,7 +1611,6 @@ Input:
 50
 60
 done
-
 Output:
 Largest number: 60, Smallest number: 20
 
@@ -1767,14 +1622,12 @@ Input:
 400
 500
 done
-
 Output:
 Largest number: 500, Smallest number: 100
 
 Test Case 5:
 Input:
 done
-
 Output:
 No numbers entered.",program,"[{""stdin"": ""5\n8\n3\n1\n6\ndone\n"", ""expected"": ""Largest number: 8, Smallest number: 1"", ""compare"": ""stdout""}, {""stdin"": ""10\n12\n15\ndone\n"", ""expected"": ""Largest number: 15, Smallest number: 10"", ""compare"": ""stdout""}, {""stdin"": ""20\n30\n40\n50\n60\ndone\n"", ""expected"": ""Largest number: 60, Smallest number: 20"", ""compare"": ""stdout""}, {""stdin"": ""100\n200\n300\n400\n500\ndone\n"", ""expected"": ""Largest number: 500, Smallest number: 100"", ""compare"": ""stdout""}, {""stdin"": ""done\n"", ""expected"": ""No numbers entered."", ""compare"": ""stdout""}]"
 37,"old_balance = ""500.45""

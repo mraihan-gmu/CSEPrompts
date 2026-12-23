@@ -10,6 +10,27 @@ CSEPrompts is a framework with hundreds of programming exercise prompts and mult
 
 ---
 
+## Version 1.2
+
+v1.2 makes every coding task checkable by machine and fixes errors in the data. The full per-item list is in [CHANGELOG.md](CHANGELOG.md); v1.1 stays available under the `v1.1` tag.
+
+- **Tests.** Each of the 219 coding items has a `Mode` (`program` or `function`) and a `Tests` list that `evaluate.py` runs. The human-readable `Test Cases` text is generated from `Tests`.
+- **Prompts.** The v1.1 wording is kept. In 133 items, one or two sentences were added at the end to state what a solver could not know otherwise: the function name, the exact output text, the input layout, or variables the grader defines. Contradictory sentences such as "Enter Sarah in the pop-up box" were removed.
+- **Fixes.** Wrong expected outputs in 6 items were corrected (for example Academic 13, test 4: "5 POTATOES"). Tasks that depended on randomness, a live web API or the current date (Academic 17, 18, 19, 29) now have deterministic tests.
+- **Checks.** A reference solution for every task passes all of its tests. A separate solver that saw only the v1.2 prompts, never the tests, passed 217 of 219 tasks, and the two prompts it missed were then clarified. The reference solutions are not published, to keep them out of training data.
+- **MCQ.** Each question now has `Question`, `Options`, `Correct` (a list, since 19 questions accept several answers) and `Multiple`. Five answer keys were incomplete or lost their indentation and were corrected (MCQ 16, 44, 46, 49, 50), and three typos in question code were fixed (MCQ 7, 21, 34).
+
+### Evaluating a model
+
+```bash
+python evaluate.py code solutions.jsonl   # one line per task: {"source": "Academic", "#": 1, "code": "..."}
+python evaluate.py mcq  answers.jsonl     # one line per question: {"#": 1, "letters": ["B"]}
+```
+
+A coding task counts as solved when all its tests pass. An MCQ reply counts as correct when it picks at least one option and every option it picks is correct. `evaluate.py` runs each test in a subprocess with a 10-second limit; run model outputs inside a container or VM. It was tested with Python 3.10 and numpy 1.26; Academic 15 also needs the `emoji` package.
+
+---
+
 ## 📝 Citation
 
 If you use this dataset, please cite our paper.
@@ -32,7 +53,7 @@ If you use this dataset, please cite our paper.
 ## CSEPrompts Benchmark
 - **Sources:** Coding websites (e.g., CodingBat, LearnPython) and MOOCs (e.g., Harvard's CS50, UMich's PforE).
 - **Statistics:** 118 coding prompts from websites, 101 from MOOCs, and 100 MCQs.
-- **Collection:** Manual collection ensuring no duplication.
+- **Collection:** Collected by hand, with duplicates removed.
 
 ---
 

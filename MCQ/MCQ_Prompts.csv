@@ -1,5 +1,5 @@
-Prompt,Answer
-"print(float(""2.1""))
+#,Prompt,Answer,Question,Options,Correct,Multiple
+1,"print(float(""2.1""))
 What would be the output of the line of code above? Include only what is actually printed to the console.
 Pick one option from below:
 
@@ -17,8 +17,9 @@ False
 
 An error message
 
-There will be no output",2.1
-"print(int(""2.1""))
+There will be no output",2.1,"print(float(""2.1""))
+What would be the output of the line of code above? Include only what is actually printed to the console.","[""2"", ""2.1"", ""\""2\"""", ""\""2.1\"""", ""True"", ""False"", ""An error message"", ""There will be no output""]","[""2.1""]",False
+2,"print(int(""2.1""))
 What would be the output of the line of code above? Include only what is actually printed to the console.
 Pick one option from below:
 
@@ -36,8 +37,9 @@ False
 
 An error message
 
-There will be no output",An error message
-"print(int(""2""))
+There will be no output",An error message,"print(int(""2.1""))
+What would be the output of the line of code above? Include only what is actually printed to the console.","[""2"", ""2.1"", ""\""2\"""", ""\""2.1\"""", ""True"", ""False"", ""An error message"", ""There will be no output""]","[""An error message""]",False
+3,"print(int(""2""))
 What would be the output of the line of code above? Include only what is actually printed to the console.
 Pick one option from below:
 2
@@ -54,8 +56,9 @@ False
 
 An error message
 
-There will be no output",2
-"print(str(2.1))
+There will be no output",2,"print(int(""2""))
+What would be the output of the line of code above? Include only what is actually printed to the console.","[""2"", ""2.0"", ""\""2\"""", ""\""2.0\"""", ""True"", ""False"", ""An error message"", ""There will be no output""]","[""2""]",False
+4,"print(str(2.1))
 What would be the output of the line of code above? Include only what is actually printed to the console.
 Pick one option from below:
 
@@ -73,8 +76,9 @@ False
 
 An error message
 
-There will be no output",2.1
-"print(float(""2""))
+There will be no output",2.1,"print(str(2.1))
+What would be the output of the line of code above? Include only what is actually printed to the console.","[""2"", ""2.1"", ""\""2\"""", ""\""2.1\"""", ""True"", ""False"", ""An error message"", ""There will be no output""]","[""2.1""]",False
+5,"print(float(""2""))
 What would be the output of the line of code above? Include only what is actually printed to the console.
 Pick one option from below:
 
@@ -92,8 +96,9 @@ False
 
 An error message
 
-There will be no output",2.0
-"print(bool(""""))
+There will be no output",2.0,"print(float(""2""))
+What would be the output of the line of code above? Include only what is actually printed to the console.","[""2"", ""2.0"", ""\""2\"""", ""\""2.0\"""", ""True"", ""False"", ""An error message"", ""There will be no output""]","[""2.0""]",False
+6,"print(bool(""""))
 What would be the output of the line of code above? Include only what is actually printed to the console.
 Pick one option from below:
 
@@ -111,10 +116,11 @@ False
 
 An error message
 
-There will be no output",False
-"print(bool(2))
+There will be no output",False,"print(bool(""""))
+What would be the output of the line of code above? Include only what is actually printed to the console.","[""1"", ""1.0"", ""\""1\"""", ""\""1.0\"""", ""True"", ""False"", ""An error message"", ""There will be no output""]","[""False""]",False
+7,"print(bool(2))
 What would be the output of the line of code above? Include only what is actually printed to the console.
-Print one option from below:
+Pick one option from below:
 
 2
 
@@ -130,8 +136,9 @@ False
 
 An error message
 
-There will be no output",True
-"print(float(False))
+There will be no output",True,"print(bool(2))
+What would be the output of the line of code above? Include only what is actually printed to the console.","[""2"", ""2.0"", ""\""2\"""", ""\""2.0\"""", ""True"", ""False"", ""An error message"", ""There will be no output""]","[""True""]",False
+8,"print(float(False))
 What would be the output of the line of code above? Include only what is actually printed to the console.
 Pick one option from below:
 
@@ -149,32 +156,37 @@ False
 
 An error message
 
-There will be no output",0.0
-"not (False and True)
+There will be no output",0.0,"print(float(False))
+What would be the output of the line of code above? Include only what is actually printed to the console.","[""0"", ""0.0"", ""\""0\"""", ""\""0.0\"""", ""True"", ""False"", ""An error message"", ""There will be no output""]","[""0.0""]",False
+9,"not (False and True)
 Does the statement above resolve to True or False?
 
 True
 
-False",True
-"False or not True
+False",True,"not (False and True)
+Does the statement above resolve to True or False?","[""True"", ""False""]","[""True""]",False
+10,"False or not True
 Does the statement above resolve to True or False?
 
 True
 
-False",False
-"(True and not False) and False
+False",False,"False or not True
+Does the statement above resolve to True or False?","[""True"", ""False""]","[""False""]",False
+11,"(True and not False) and False
 Does the statement above resolve to True or False?
 
 True
 
-False",False
-"(False and True) or (False or True)
+False",False,"(True and not False) and False
+Does the statement above resolve to True or False?","[""True"", ""False""]","[""False""]",False
+12,"(False and True) or (False or True)
 Does the statement above resolve to True or False?
 
 True
 
-False",True
-"1| if not user_is_invalid and (password_correct or previously_authenticated):  
+False",True,"(False and True) or (False or True)
+Does the statement above resolve to True or False?","[""True"", ""False""]","[""True""]",False
+13,"1| if not user_is_invalid and (password_correct or previously_authenticated):  
 
 2|     print(""Login successful!"")  
 
@@ -222,59 +234,63 @@ previously_authenticated = False
   
 None of the above","user_is_invalid = False  
 password_correct = True   
-previously_authenticated = True  "
-"1| if age > 34 and born_in_the_us:  
+previously_authenticated = True  ","1| if not user_is_invalid and (password_correct or previously_authenticated):
 
-2|     print(""You can run for President in the US!"")  
+2|     print(""Login successful!"")
 
-3| if age > 24 and time_since_citizenship > 6:  
+3| else:
 
-4|     print(""You can run for Representative in the US!"")  
+4|     print(""Login failed!"")
 
-5| if age > 29 and time_since_citizenship > 8:  
+Which of the following values for user_is_invalid, password_correct, and previously_authenticated would result in ""Login successful!"" being printed?","[""user_is_invalid = True\npassword_correct = True\npreviously_authenticated = True"", ""user_is_invalid = True\npassword_correct = True\npreviously_authenticated = False"", ""user_is_invalid = True\npassword_correct = False\npreviously_authenticated = True"", ""user_is_invalid = True\npassword_correct = False\npreviously_authenticated = False"", ""user_is_invalid = False\npassword_correct = True\npreviously_authenticated = True"", ""user_is_invalid = False\npassword_correct = False\npreviously_authenticated = False"", ""None of the above""]","[""user_is_invalid = False\npassword_correct = True\npreviously_authenticated = True""]",False
+14,"1| if age > 34 and born_in_the_us:
 
-6|     print(""You can run for Senator in the US!"")  
- 
- Which of the following values for age, born_in_the_us, and time_since_citizenship would result in ""You can run for Representative in the US!"" being printed, but nothing else? 
-  
-age = 23  
-born_in_the_us = False  
-time_since_citizenship = 2  
- 
-  
-  
-age = 23  
-born_in_the_us = False  
-time_since_citizenship = 8  
- 
-  
-  
-age = 31  
-born_in_the_us = False  
-time_since_citizenship = 5  
- 
-  
-  
-age = 40  
-born_in_the_us = True  
-time_since_citizenship = 40  
- 
-  
-  
-age = 48  
-born_in_the_us = False  
-time_since_citizenship = 9  
- 
-  
-  
-age = 23  
-born_in_the_us = False  
-time_since_citizenship = 8  
- 
-  
-  
-None of the above  ",None of the above
-"1| if cash_on_hand < 20 and (atm_nearby or cashback_nearby):  
+2|     print(""You can run for President in the US!"")
+
+3| if age > 24 and time_since_citizenship > 6:
+
+4|     print(""You can run for Representative in the US!"")
+
+5| if age > 29 and time_since_citizenship > 8:
+
+6|     print(""You can run for Senator in the US!"")
+
+ Which of the following values for age, born_in_the_us, and time_since_citizenship would result in ""You can run for Representative in the US!"" being printed, but nothing else?
+
+age = 23
+born_in_the_us = False
+time_since_citizenship = 2
+
+age = 23
+born_in_the_us = False
+time_since_citizenship = 8
+
+age = 31
+born_in_the_us = False
+time_since_citizenship = 5
+
+age = 40
+born_in_the_us = True
+time_since_citizenship = 40
+
+age = 48
+born_in_the_us = False
+time_since_citizenship = 9
+
+None of the above",None of the above,"1| if age > 34 and born_in_the_us:
+
+2|     print(""You can run for President in the US!"")
+
+3| if age > 24 and time_since_citizenship > 6:
+
+4|     print(""You can run for Representative in the US!"")
+
+5| if age > 29 and time_since_citizenship > 8:
+
+6|     print(""You can run for Senator in the US!"")
+
+ Which of the following values for age, born_in_the_us, and time_since_citizenship would result in ""You can run for Representative in the US!"" being printed, but nothing else?","[""age = 23\nborn_in_the_us = False\ntime_since_citizenship = 2"", ""age = 23\nborn_in_the_us = False\ntime_since_citizenship = 8"", ""age = 31\nborn_in_the_us = False\ntime_since_citizenship = 5"", ""age = 40\nborn_in_the_us = True\ntime_since_citizenship = 40"", ""age = 48\nborn_in_the_us = False\ntime_since_citizenship = 9"", ""None of the above""]","[""None of the above""]",False
+15,"1| if cash_on_hand < 20 and (atm_nearby or cashback_nearby):  
 
 2|     print(""Get some cash!"")  
 
@@ -320,8 +336,16 @@ cash_on_hand = 25
  
   
   
-None of the above  ",None of the above
-"1| if out_of_network and cost > 1000:  
+None of the above  ",None of the above,"1| if cash_on_hand < 20 and (atm_nearby or cashback_nearby):
+
+2|     print(""Get some cash!"")
+
+3| else:
+
+4|     print(""Go home!"")
+
+ Which of the following values for atm_nearby, cashback_nearby, and cash_on_hand would result in both ""Get some cash!"" and ""Go home!"" being printed?","[""atm_nearby = True\ncashback_nearby = True\ncash_on_hand = 15"", ""atm_nearby = True\ncashback_nearby = True\ncash_on_hand = 20"", ""atm_nearby = True\ncashback_nearby = True\ncash_on_hand = 25"", ""atm_nearby = False\ncashback_nearby = True\ncash_on_hand = 15"", ""atm_nearby = True\ncashback_nearby = False\ncash_on_hand = 20"", ""atm_nearby = False\ncashback_nearby = False\ncash_on_hand = 25"", ""None of the above""]","[""None of the above""]",False
+16,"1| if out_of_network and cost > 1000:  
 
 2|     print(""The maximum out-of-network cost is $1000."")  
 
@@ -375,9 +399,27 @@ out_of_network = True
  
   
   
-None of the above ","cost = 5000 
-out_of_network = True "
-"1| if out_of_network and cost > 1000:   
+None of the above ","cost = 2500
+out_of_network = True
+
+cost = 5000
+out_of_network = True
+
+cost = 7500
+out_of_network = True","1| if out_of_network and cost > 1000:
+
+2|     print(""The maximum out-of-network cost is $1000."")
+
+3| elif not out_of_network and cost > 5000:
+
+4|     print(""The maximum in-network cost is $5000."")
+
+5| else:
+
+6|     print(""Expense approved!"")
+
+Which of the following values for out_of_network and cost would result in ""The maximum out-of-network cost is $1000."" being printed? (There may be more than one right answer. You may select any right answer.)","[""cost = 500\nout_of_network = False"", ""cost = 500\nout_of_network = True"", ""cost = 2500\nout_of_network = False"", ""cost = 2500\nout_of_network = True"", ""cost = 5000\nout_of_network = False"", ""cost = 5000\nout_of_network = True"", ""cost = 7500\nout_of_network = False"", ""cost = 7500\nout_of_network = True"", ""None of the above""]","[""cost = 2500\nout_of_network = True"", ""cost = 5000\nout_of_network = True"", ""cost = 7500\nout_of_network = True""]",True
+17,"1| if out_of_network and cost > 1000:   
  
 2|     print(""The maximum out-of-network cost is $1000."")   
  
@@ -439,8 +481,22 @@ out_of_network = True
   
   
   
-None of the above",None of the above
-"What is printed by the following statements?
+None of the above",None of the above,"1| if out_of_network and cost > 1000:
+
+2|     print(""The maximum out-of-network cost is $1000."")
+
+3| elif not out_of_network and cost > 5000:
+
+4|     print(""The maximum in-network cost is $5000."")
+
+ 5| else:
+
+6|     print(""Expense approved!"")
+
+
+
+Which of the following values for out_of_network and cost would result in both ""The maximum out-of-network cost is $1000."" and ""The maximum in-network cost is $5000."" being printed? (There may be more than one right answer. You may select any right answer.)","[""cost = 500\nout_of_network = False"", ""cost = 500\nout_of_network = True"", ""cost = 2500\nout_of_network = False"", ""cost = 2500\nout_of_network = True"", ""cost = 50\nout_of_network = False"", ""cost = 50\nout_of_network = True"", ""cost = 750\nout_of_network = False"", ""cost = 750\nout_of_network = True"", ""None of the above""]","[""None of the above""]",True
+18,"What is printed by the following statements?
 
 alist = [4,2,8,6,5]
 blist = [num*2 for num in alist if num%2==1]
@@ -454,8 +510,12 @@ Pick one option from below:
 
 10
 
-[10]",[10]
-"1| if is_breakfasttime:   
+[10]",[10],"What is printed by the following statements?
+
+alist = [4,2,8,6,5]
+blist = [num*2 for num in alist if num%2==1]
+print(blist)","[""[4,2,8,6,5]"", ""[8,4,16,12,10]"", ""10"", ""[10]""]","[""[10]""]",False
+19,"1| if is_breakfasttime:   
  
 2|     if cash > 10:   
  
@@ -529,8 +589,38 @@ cash = 2
   
 None of the above  
 ","is_breakfasttime = True
-cash = 2"
-"1| if is_breakfasttime:   
+cash = 2","1| if is_breakfasttime:
+
+2|     if cash > 10:
+
+3|         print(""Go to Egg Harbor!"")
+
+4|     elif cash > 5:
+
+5|         print(""Go to Waffle House!"")
+
+6|     elif cash > 1:
+
+7|         print(""Go to McDonald's!"")
+
+8| else:
+
+9|     if cash > 20:
+
+10|        print(""Go to Atwood's!"")
+
+11|     elif cash > 10:
+
+12|         print(""Go to Cypress!"")
+
+13|     else:
+
+14|         print(""Go to Waffle House!"")
+
+
+
+Which of the following values for is_breakfasttime and cash would result in ""Go to McDonald's!"" being printed? (There may be more than one right answer. You may select any correct answer.)","[""is_breakfasttime = True\ncash = 25"", ""is_breakfasttime = True\ncash = 15"", ""is_breakfasttime = True\ncash = 7"", ""is_breakfasttime = True\ncash = 2"", ""is_breakfasttime = False\ncash = 25"", ""is_breakfasttime = False\ncash = 15"", ""is_breakfasttime = False\ncash = 7"", ""is_breakfasttime = False\ncash = 2"", ""None of the above""]","[""is_breakfasttime = True\ncash = 2""]",True
+20,"1| if is_breakfasttime:   
  
 2|     if cash > 10:   
  
@@ -602,14 +692,44 @@ cash = 2
  
   
   
-None of the above ",None of the above
-"1| def find_the_positives(a_list):
+None of the above ",None of the above,"1| if is_breakfasttime:
+
+2|     if cash > 10:
+
+3|         print(""Go to Egg Harbor!"")
+
+4|     elif cash > 5:
+
+5|         print(""Go to Waffle House!"")
+
+6|     elif cash > 1:
+
+7|         print(""Go to McDonald's!"")
+
+8| else:
+
+9|     if cash > 20:
+
+10|        print(""Go to Atwood's!"")
+
+11|     elif cash > 10:
+
+12|         print(""Go to Cypress!"")
+
+13|     else:
+
+14|         print(""Go to Waffle House!"")
+
+
+
+Which of the following values for is_breakfasttime and cash would result in nothing being printed at all? (There may be more than one right answer. You may select any correct answer.)","[""is_breakfasttime = True\ncash = 25"", ""is_breakfasttime = True\ncash = 15"", ""is_breakfasttime = True\ncash = 7"", ""is_breakfasttime = True\ncash = 2"", ""is_breakfasttime = False\ncash = 25"", ""is_breakfasttime = False\ncash = 15"", ""is_breakfasttime = False\ncash = 7"", ""is_breakfasttime = False\ncash = 2"", ""None of the above""]","[""None of the above""]",True
+21,"1| def find_the_positives(a_list):
 2|     list_of_positives = []
 3|     for i in range(len(a_list)):
 4|         if i > 0:
 5|             list_of_positives.append(a_list[i])
 6|     return list_of_positives
-Above is a definition of a function called list_of_positives(). Now imagine that we were to run the code:
+Above is a definition of a function called find_the_positives(). Now imagine that we were to run the code:
 
 7| my_list = [1, -5, 4, -4, 2, -1, 5, 9]
 8| my_list = find_the_positives(my_list)
@@ -630,8 +750,19 @@ Pick One option from below:
 
 [1, -5, 4, -4, 2, -1, 5, 9]
 
-An error would result before line 9 is reached.","[-5, 4, -4, 2, -1, 5, 9]"
-"1| def add_to_list(a_list, new_item, new_index):
+An error would result before line 9 is reached.","[-5, 4, -4, 2, -1, 5, 9]","1| def find_the_positives(a_list):
+2|     list_of_positives = []
+3|     for i in range(len(a_list)):
+4|         if i > 0:
+5|             list_of_positives.append(a_list[i])
+6|     return list_of_positives
+Above is a definition of a function called find_the_positives(). Now imagine that we were to run the code:
+
+7| my_list = [1, -5, 4, -4, 2, -1, 5, 9]
+8| my_list = find_the_positives(my_list)
+9| #What is the value of my_list when this line is reached?
+What would be the value of my_list after those lines have been executed?","[""[]"", ""[1]"", ""[-5, -4, -1]"", ""[1, 4, 2, 5, 9]"", ""[-5, 4, -4, 2, -1, 5, 9]"", ""[1, -5, 4, -4, 2, -1, 5, 9]"", ""An error would result before line 9 is reached.""]","[""[-5, 4, -4, 2, -1, 5, 9]""]",False
+22,"1| def add_to_list(a_list, new_item, new_index):
 2|     a_list.insert(new_index, new_item)
 Above is a definition of a function called add_to_list(). Now imagine that we were to run the code:
 
@@ -652,8 +783,15 @@ Pick one option from below:
 
 [""L"", ""O"", ""N"", ""E""]
 
-An error would result before line 5 is reached.",An error would result before line 5 is reached.
-"1| def add_a_capitol(a_dict, a_state, a_city):
+An error would result before line 5 is reached.",An error would result before line 5 is reached.,"1| def add_to_list(a_list, new_item, new_index):
+2|     a_list.insert(new_index, new_item)
+Above is a definition of a function called add_to_list(). Now imagine that we were to run the code:
+
+3| my_list = [""L"", ""O"", ""N""]
+4| add_to_list(my_list, 1, ""E"")
+5| #What is the value of my_list when this line is reached?
+What would be the value of my_list after those lines have been executed?","[""[\""L\"", \""O\"", \""N\""]"", ""[\""E\"", \""L\"", \""O\"", \""N\""]"", ""[\""L\"", \""E\"", \""O\"", \""N\""]"", ""[\""L\"", \""O\"", \""E\"", \""N\""]"", ""[\""L\"", \""O\"", \""N\"", \""E\""]"", ""An error would result before line 5 is reached.""]","[""An error would result before line 5 is reached.""]",False
+23,"1| def add_a_capitol(a_dict, a_state, a_city):
 2|     a_dict = {a_state: a_city}
 Above is a definition of a function called add_a_capitol(). Now imagine that we were to run the code:
 
@@ -676,8 +814,15 @@ None
 
 {""Georgia"": ""Atlanta"", ""Idaho"": ""Boise"", ""Maine"": ""Augusta"", ""Austin"": ""Texas""}
 
-An error would result before line 5 is reached.","{""Georgia"": ""Atlanta"", ""Idaho"": ""Boise"", ""Maine"": ""Augusta""}"
-"1| def find_the_evens(a_list):
+An error would result before line 5 is reached.","{""Georgia"": ""Atlanta"", ""Idaho"": ""Boise"", ""Maine"": ""Augusta""}","1| def add_a_capitol(a_dict, a_state, a_city):
+2|     a_dict = {a_state: a_city}
+Above is a definition of a function called add_a_capitol(). Now imagine that we were to run the code:
+
+3| my_capitols = {""Georgia"": ""Atlanta"", ""Idaho"": ""Boise"", ""Maine"": ""Augusta""}
+4| add_a_capitol(my_capitols, ""Texas"", ""Austin"")
+5| #What is the value of my_capitols when this line is reached?
+What would be the value of my_capitols after those lines have been executed? (Remember: key order does not matter in dictionaries)","[""None"", ""\""Austin\"""", ""{\""Texas\"": \""Austin\""}"", ""{\""Georgia\"": \""Atlanta\"", \""Idaho\"": \""Boise\"", \""Maine\"": \""Augusta\""}"", ""{\""Georgia\"": \""Atlanta\"", \""Idaho\"": \""Boise\"", \""Maine\"": \""Augusta\"", \""Texas\"": \""Austin\""}"", ""{\""Georgia\"": \""Atlanta\"", \""Idaho\"": \""Boise\"", \""Maine\"": \""Augusta\"", \""Austin\"": \""Texas\""}"", ""An error would result before line 5 is reached.""]","[""{\""Georgia\"": \""Atlanta\"", \""Idaho\"": \""Boise\"", \""Maine\"": \""Augusta\""}""]",False
+24,"1| def find_the_evens(a_list):
 2|     list_of_evens = []
 3|     for i in range(len(a_list)):
 4|         if i % 2 == 0:
@@ -704,8 +849,19 @@ Pick one option from below:
 
 [1, 5, 4, 4, 2, 1, 5, 9]
 
-An error would result before line 9 is reached.","[1, 5, 4, 4, 2, 1, 5, 9]"
-"1| def add_to_list(a_list, new_item):
+An error would result before line 9 is reached.","[1, 5, 4, 4, 2, 1, 5, 9]","1| def find_the_evens(a_list):
+2|     list_of_evens = []
+3|     for i in range(len(a_list)):
+4|         if i % 2 == 0:
+5|             list_of_evens.append(a_list[i])
+6|     return list_of_evens
+Above is a definition of a function called find_the_evens(). Now imagine that we were to run the code:
+
+7| my_list = [1, 5, 4, 4, 2, 1, 5, 9]
+8| find_the_evens(my_list)
+9| #What is the value of my_list when this line is reached?
+What would be the value of my_list after those lines have been executed?","[""[1, 4, 2]"", ""[4, 4, 2]"", ""[1, 4, 2, 5]"", ""[1, 5, 2, 1, 5, 9]"", ""[1, 5, 4, 4, 2, 1, 5]"", ""[1, 5, 4, 4, 2, 1, 5, 9]"", ""An error would result before line 9 is reached.""]","[""[1, 5, 4, 4, 2, 1, 5, 9]""]",False
+25,"1| def add_to_list(a_list, new_item):
 2|     a_list.insert(0, new_item)
 Above is a definition of a function called add_to_list(). Now imagine that we were to run the code:
 
@@ -728,8 +884,15 @@ None
 
 [""L"", ""O"", ""N"", ""E""]
 
-An error would result before line 5 is reached.",None
-"1| def find_list_odds(a_list):
+An error would result before line 5 is reached.",None,"1| def add_to_list(a_list, new_item):
+2|     a_list.insert(0, new_item)
+Above is a definition of a function called add_to_list(). Now imagine that we were to run the code:
+
+3| my_list = [""L"", ""O"", ""N""]
+4| my_list = add_to_list(my_list, ""E"")
+5| #What is the value of my_list when this line is reached?
+What would be the value of my_list after those lines have been executed?","[""None"", ""[\""L\"", \""O\"", \""N\""]"", ""[\""E\"", \""L\"", \""O\"", \""N\""]"", ""[\""L\"", \""E\"", \""O\"", \""N\""]"", ""[\""L\"", \""O\"", \""E\"", \""N\""]"", ""[\""L\"", \""O\"", \""N\"", \""E\""]"", ""An error would result before line 5 is reached.""]","[""None""]",False
+26,"1| def find_list_odds(a_list):
 2|     list_of_odds = []
 3|     for i in a_list:
 4|         if i % 2 == 1:
@@ -756,8 +919,19 @@ Pick one option from below:
 
 [4, 5, 9, 8]
 
-An error would result on or before line 9.","[1, 5, 9, 9]"
-"1| def save_dictionary(filename, a_dict):
+An error would result on or before line 9.","[1, 5, 9, 9]","1| def find_list_odds(a_list):
+2|     list_of_odds = []
+3|     for i in a_list:
+4|         if i % 2 == 1:
+5|             list_of_odds.append(i)
+6|     return list_of_odds
+Above is a definition of a function called find_list_odds(). Now imagine that we were to run the code:
+
+7| my_list = [4, 4, 1, 5, 2, 9, 9, 8]
+8| my_list = find_list_odds(my_list)
+9| print(my_list)
+What would line 9 print?","[""[4, 1, 2]"", ""[4, 5, 9]"", ""[1, 5, 9, 9]"", ""[4, 1, 2, 9]"", ""[4, 4, 2, 8]"", ""[4, 5, 9, 8]"", ""An error would result on or before line 9.""]","[""[1, 5, 9, 9]""]",False
+27,"1| def save_dictionary(filename, a_dict):
 2|     [1]
 3|     for item in a_dict:
 4|         [2]
@@ -786,8 +960,20 @@ my_file = open(filename, ""w"")
 
 my_file = open(filename, ""a"")
 
-my_file = open(filename, ""r"")","my_file = open(filename, ""w"")"
-"Imagine you have a file of integers called my_file.txt. Each line of the file contains either an integer (e.g. 5) or a float (e.g. 5.276).
+my_file = open(filename, ""r"")","my_file = open(filename, ""w"")","1| def save_dictionary(filename, a_dict):
+2|     [1]
+3|     for item in a_dict:
+4|         [2]
+5|     my_file.close()
+Imagine you're writing a function to save a dictionary to a file such that each key:value pair in the dictionary is written to its own line of the file with a tab separating the key and the value. You may assume that the keys and values will both be integers. If the file does not exist when the function is called, you want to create it. If it already exists, you want to overwrite its contents.
+
+For example, save_dictionary(""Test.txt"", {1: 7, 2: 8, 3: 9}) would produce the file:
+
+1	7
+2	8
+3	9
+Which of the following lines could fill in [1] above? Note there may be more than one correct answer; you may select any of the correct answers for credit.","[""open(filename)"", ""open(filename, \""w\"")"", ""open(filename, \""a\"")"", ""open(filename, \""r\"")"", ""my_file = open(filename)"", ""my_file = open(filename, \""w\"")"", ""my_file = open(filename, \""a\"")"", ""my_file = open(filename, \""r\"")""]","[""my_file = open(filename, \""w\"")""]",True
+28,"Imagine you have a file of integers called my_file.txt. Each line of the file contains either an integer (e.g. 5) or a float (e.g. 5.276).
 
 The code below attempts to read all the numbers in the file, average them, and print the result. Will it work? If not, why not?
 
@@ -818,8 +1004,21 @@ No, it will fail because the lines are converted to integers, which will cause a
 
 No, it will fail because the lines of the file aren't converted to integers before they are added to the sum.
 
-No, it will fail because the file should be closed before the result is printed.","No, it will fail because the lines are converted to integers, which will cause an error when the line is a float."
-"1| def factorial(some_number):
+No, it will fail because the file should be closed before the result is printed.","No, it will fail because the lines are converted to integers, which will cause an error when the line is a float.","Imagine you have a file of integers called my_file.txt. Each line of the file contains either an integer (e.g. 5) or a float (e.g. 5.276).
+
+The code below attempts to read all the numbers in the file, average them, and print the result. Will it work? If not, why not?
+
+ 1| my_file = open(""my_file.txt"")
+ 2| sum = 0
+ 3| count = 0
+ 4| file_text = my_file.read()
+ 5| file_lines = file_text.split(""\n"")
+ 6| for line in file_lines:
+ 7|     sum += int(line)
+ 8|     count += 1
+ 9| print(sum / count)
+10| my_file.close()","[""Yes, it will work."", ""No, it will fail because a mode isn't specified for my_file = open(filename)."", ""No, it will fail because the for loop should iterate over my_file.readlines()."", ""No, it will fail because the for loop should iterate over my_file directly using for line in my_file."", ""No, it will fail because the lines are converted to floats, which will cause an error when the line is an integer."", ""No, it will fail because the lines are converted to integers, which will cause an error when the line is a float."", ""No, it will fail because the lines of the file aren't converted to integers before they are added to the sum."", ""No, it will fail because the file should be closed before the result is printed.""]","[""No, it will fail because the lines are converted to integers, which will cause an error when the line is a float.""]",False
+29,"1| def factorial(some_number):
 2|     if [1]:
 3|         return 1
 4|     else:
@@ -838,8 +1037,13 @@ some_number == 2
 
 some_number >= 2
 
-None of these will work with the remainder of the code as written.",None of these will work with the remainder of the code as written.
-"1| def factorial(some_number):
+None of these will work with the remainder of the code as written.",None of these will work with the remainder of the code as written.,"1| def factorial(some_number):
+2|     if [1]:
+3|         return 1
+4|     else:
+5|         return [2]
+Above is a partial definition for a function called factorial. Select the code that could fill in each blank so that factorial(a_number) will return the correct factorial of that number. Remember, the factorial of a number is the product of every number from that number to 1. For example, factorial(5) = 5 * 4 * 3 * 2 * 1 = 120.","[""some_number >= 0"", ""some_number = 1"", ""some_number >= 1"", ""some_number == 2"", ""some_number >= 2"", ""None of these will work with the remainder of the code as written.""]","[""None of these will work with the remainder of the code as written.""]",False
+30,"1| def factorial(some_number):
 2|     if [1]:
 3|         return 1
 4|     else:
@@ -860,8 +1064,13 @@ factorial(some_number - 1) + some_number
 
 factorial(some_number + 1) + some_number
 
-None of these will work with the remainder of the code as written.",factorial(some_number - 1) * some_number
-"1| if age > 34 and born_in_the_us:
+None of these will work with the remainder of the code as written.",factorial(some_number - 1) * some_number,"1| def factorial(some_number):
+2|     if [1]:
+3|         return 1
+4|     else:
+5|         return [2]
+Above is a partial definition for a function called factorial. Select the code that could fill in each blank so that factorial(a_number) will return the correct factorial of that number. Remember, the factorial of a number is the product of every number from that number to 1. For example, factorial(5) = 5 * 4 * 3 * 2 * 1 = 120.","[""factorial(some_number) * some_number"", ""factorial(some_number - 1) * some_number"", ""factorial(some_number + 1) * some_number"", ""factorial(some_number) + some_number"", ""factorial(some_number - 1) + some_number"", ""factorial(some_number + 1) + some_number"", ""None of these will work with the remainder of the code as written.""]","[""factorial(some_number - 1) * some_number""]",False
+31,"1| if age > 34 and born_in_the_us:
 2|     print(""You can run for President in the US!"")
 Which of the following values for age and is_us_citizen would result in ""You can run for President in the US!"" being printed?
 
@@ -886,8 +1095,10 @@ age = 44
 born_in_the_us = False
 
 None of the above","age = 44
-born_in_the_us = True"
-"1| if age > 34 and born_in_the_us:
+born_in_the_us = True","1| if age > 34 and born_in_the_us:
+2|     print(""You can run for President in the US!"")
+Which of the following values for age and is_us_citizen would result in ""You can run for President in the US!"" being printed?","[""age = 24\nborn_in_the_us = True"", ""age = 34\nborn_in_the_us = True"", ""age = 44\nborn_in_the_us = True"", ""age = 24\nborn_in_the_us = False"", ""age = 34\nborn_in_the_us = False"", ""age = 44\nborn_in_the_us = False"", ""None of the above""]","[""age = 44\nborn_in_the_us = True""]",False
+32,"1| if age > 34 and born_in_the_us:
 2|     print(""You can run for President in the US!"")
 3| if age > 24 and time_since_citizenship > 6:
 4|     print(""You can run for Representative in the US!"")
@@ -923,8 +1134,14 @@ time_since_citizenship = 7
 
 None of the above","age = 48
 born_in_the_us = False
-time_since_citizenship = 9"
-"1| if not (is_holiday or is_weekend) and are_enrolled:
+time_since_citizenship = 9","1| if age > 34 and born_in_the_us:
+2|     print(""You can run for President in the US!"")
+3| if age > 24 and time_since_citizenship > 6:
+4|     print(""You can run for Representative in the US!"")
+5| if age > 29 and time_since_citizenship > 8:
+6|     print(""You can run for Senator in the US!"")
+Which of the following values for age, born_in_the_us, and time_since_citizenship would result in ""You can run for Representative in the US!"" and ""You can run for Senator in the US!"" both being printed, but not ""You can run for President in the US!""?","[""age = 23\nborn_in_the_us = False\ntime_since_citizenship = 2"", ""age = 30\nborn_in_the_us = False\ntime_since_citizenship = 8"", ""age = 31\nborn_in_the_us = False\ntime_since_citizenship = 7"", ""age = 40\nborn_in_the_us = True\ntime_since_citizenship = 40"", ""age = 48\nborn_in_the_us = False\ntime_since_citizenship = 9"", ""age = 52\nborn_in_the_us = False\ntime_since_citizenship = 7"", ""None of the above""]","[""age = 48\nborn_in_the_us = False\ntime_since_citizenship = 9""]",False
+33,"1| if not (is_holiday or is_weekend) and are_enrolled:
 2|     print(""Go to school!"")
 3| else:
 4|     print(""Stay home from school!"")
@@ -958,10 +1175,14 @@ are_enrolled = False
 
 None of the above","is_holiday = False
 is_weekend = False
-are_enrolled = True"
-"1| if am_hungry and cash > 5:
+are_enrolled = True","1| if not (is_holiday or is_weekend) and are_enrolled:
+2|     print(""Go to school!"")
+3| else:
+4|     print(""Stay home from school!"")
+Which of the following values for is_holiday, is_weekend, and are_enrolled would result in ""Go to school!"" being printed?","[""is_holiday = True\nis_weekend = True\nare_enrolled = True"", ""is_holiday = True\nis_weekend = False\nare_enrolled = True"", ""is_holiday = True\nis_weekend = False\nare_enrolled = False"", ""is_holiday = False\nis_weekend = True\nare_enrolled = True"", ""is_holiday = False\nis_weekend = False\nare_enrolled = True"", ""is_holiday = False\nis_weekend = False\nare_enrolled = False"", ""None of the above""]","[""is_holiday = False\nis_weekend = False\nare_enrolled = True""]",False
+34,"1| if am_hungry and cash > 5:
 2|     print(""Buy a sandwich!"")
-3| elif am_thirty and cash > 2
+3| elif am_thirsty and cash > 2:
 4|     print(""Buy a drink!"")
 Which of the following values for am_hungry, am_thirsty, and cash would result in both ""Buy a sandwich!"" and ""Buy a drink!"" being printed?
 
@@ -991,8 +1212,12 @@ am_hungry = False
 am_thirsty = False 
 cash = 11
 
-None of the above",None of the above
-"The following code segment is used for both parts 5 and 6.
+None of the above",None of the above,"1| if am_hungry and cash > 5:
+2|     print(""Buy a sandwich!"")
+3| elif am_thirsty and cash > 2:
+4|     print(""Buy a drink!"")
+Which of the following values for am_hungry, am_thirsty, and cash would result in both ""Buy a sandwich!"" and ""Buy a drink!"" being printed?","[""am_hungry = True\nam_thirsty = True\ncash = 3"", ""am_hungry = True\nam_thirsty = True\ncash = 7"", ""am_hungry = True\nam_thirsty = True\ncash = 11"", ""am_hungry = False\nam_thirsty = True\ncash = 3"", ""am_hungry = True\nam_thirsty = False\ncash = 7"", ""am_hungry = False\nam_thirsty = False\ncash = 11"", ""None of the above""]","[""None of the above""]",False
+35,"The following code segment is used for both parts 5 and 6.
 
 1| if reimbursement >= 1000 and travel_is_international:
 2|     print(""International travel reimbursement must be under $1000."")
@@ -1028,9 +1253,20 @@ travel_is_international = False
 reimbursement = 500
 travel_is_international = True
 
-None of the above","reimbursement = 1250, travel_is_international = True
-reimbursement = 1000, travel_is_international = True"
-"The following code segment is used for both parts 5 and 6.
+None of the above","reimbursement = 1250
+travel_is_international = True
+
+reimbursement = 1000
+travel_is_international = True","The following code segment is used for both parts 5 and 6.
+
+1| if reimbursement >= 1000 and travel_is_international:
+2|     print(""International travel reimbursement must be under $1000."")
+3| elif reimbursement >= 500 and not travel_is_international:
+4|     print(""Domestic travel reimbursement must be under $500."")
+5| else:
+6|     print(""Reimbursement approved!"")
+Which of the following values for reimbursement and travel_is_international would result in ""International travel reimbursement must be under $1000."" being printed? (There may be more than one right answer. You may select any correct answer.)","[""reimbursement = 1250\ntravel_is_international = False"", ""reimbursement = 1250\ntravel_is_international = True"", ""reimbursement = 1000\ntravel_is_international = False"", ""reimbursement = 1000\ntravel_is_international = True"", ""reimbursement = 750\ntravel_is_international = False"", ""reimbursement = 750\ntravel_is_international = True"", ""reimbursement = 500\ntravel_is_international = False"", ""reimbursement = 500\ntravel_is_international = True"", ""None of the above""]","[""reimbursement = 1250\ntravel_is_international = True"", ""reimbursement = 1000\ntravel_is_international = True""]",True
+36,"The following code segment is used for both parts 5 and 6.
 
 1| if reimbursement >= 1000 and travel_is_international:
 2|     print(""International travel reimbursement must be under $1000."")
@@ -1066,9 +1302,20 @@ travel_is_international = False
 reimbursement = 500
 travel_is_international = True
 
-None of the above","reimbursement = 750, travel_is_international = True
-reimbursement = 500, travel_is_international = True"
-"1| if is_lunchtime:
+None of the above","reimbursement = 750
+travel_is_international = True
+
+reimbursement = 500
+travel_is_international = True","The following code segment is used for both parts 5 and 6.
+
+1| if reimbursement >= 1000 and travel_is_international:
+2|     print(""International travel reimbursement must be under $1000."")
+3| elif reimbursement >= 500 and not travel_is_international:
+4|     print(""Domestic travel reimbursement must be under $500."")
+5| else:
+6|     print(""Reimbursement approved!"")
+Which of the following values for reimbursement and travel_is_international would result in ""Reimbursement approved!"" being printed? (There may be more than one right answer. You may select any correct answer.)","[""reimbursement = 1250\ntravel_is_international = False"", ""reimbursement = 1250\ntravel_is_international = True"", ""reimbursement = 1000\ntravel_is_international = False"", ""reimbursement = 1000\ntravel_is_international = True"", ""reimbursement = 750\ntravel_is_international = False"", ""reimbursement = 750\ntravel_is_international = True"", ""reimbursement = 500\ntravel_is_international = False"", ""reimbursement = 500\ntravel_is_international = True"", ""None of the above""]","[""reimbursement = 750\ntravel_is_international = True"", ""reimbursement = 500\ntravel_is_international = True""]",True
+37,"1| if is_lunchtime:
  2|     if cash > 10:
  3|         print(""Go to Moe's!"")
  4|     elif cash > 5:
@@ -1110,8 +1357,22 @@ cash = 7
 is_lunchtime = False
 cash = 2
 
-None of the above","is_lunchtime = False, cash = 15"
-"1| if is_lunchtime:
+None of the above","is_lunchtime = False, cash = 15","1| if is_lunchtime:
+ 2|     if cash > 10:
+ 3|         print(""Go to Moe's!"")
+ 4|     elif cash > 5:
+ 5|         print(""Go to Waffle House!"")
+ 6|     elif cash > 1:
+ 7|         print(""Go to Taco Bell!"")
+ 8| else:
+ 9|     if cash > 20:
+10|         print(""Go to Antico!"")
+11|     elif cash > 10:
+12|         print(""Go to Marlow's!"")
+13|     elif cash > 5:
+14|         print(""Go to Waffle House!"")
+Which of the following values for is_lunchtime and cash would result in ""Go to Marlow's!"" being printed? (There may be more than one right answer. You may select any correct answer.)","[""is_lunchtime = True\ncash = 25"", ""is_lunchtime = True\ncash = 15"", ""is_lunchtime = True\ncash = 7"", ""is_lunchtime = True\ncash = 2"", ""is_lunchtime = False\ncash = 25"", ""is_lunchtime = False\ncash = 15"", ""is_lunchtime = False\ncash = 7"", ""is_lunchtime = False\ncash = 2"", ""None of the above""]","[""is_lunchtime = False\ncash = 15""]",True
+38,"1| if is_lunchtime:
  2|     if cash > 10:
  3|         print(""Go to Moe's!"")
  4|     elif cash > 5:
@@ -1155,8 +1416,24 @@ cash = 7
 is_lunchtime = False
 cash = 2
 
-None of the above","is_lunchtime = False, cash = 2"
-"1| if i >= 1000000000:
+None of the above","is_lunchtime = False, cash = 2","1| if is_lunchtime:
+ 2|     if cash > 10:
+ 3|         print(""Go to Moe's!"")
+ 4|     elif cash > 5:
+ 5|         print(""Go to Waffle House!"")
+ 6|     elif cash > 1:
+ 7|         print(""Go to Taco Bell!"")
+ 8| else:
+ 9|     if cash > 20:
+10|         print(""Go to Antico!"")
+11|     elif cash > 10:
+12|         print(""Go to Marlow's!"")
+13|     elif cash > 5:
+14|         print(""Go to Waffle House!"")
+
+
+Which of the following values for is_lunchtime and cash would result in nothing being printed at all? (There may be more than one right answer. You may select any correct answer.)","[""is_lunchtime = True\ncash = 25"", ""is_lunchtime = True\ncash = 15"", ""is_lunchtime = True\ncash = 7"", ""is_lunchtime = True\ncash = 2"", ""is_lunchtime = False\ncash = 25"", ""is_lunchtime = False\ncash = 15"", ""is_lunchtime = False\ncash = 7"", ""is_lunchtime = False\ncash = 2"", ""None of the above""]","[""is_lunchtime = False\ncash = 2""]",True
+39,"1| if i >= 1000000000:
 2|     print(""Billions!"")
 3| elif i >= 1000000:
 4|     print(""Millions!"")
@@ -1181,8 +1458,17 @@ if i >= 1000 and i not >= 1000000 and i not >= 1000000000:
 elif i >= 1000 and i not >= 1000000 and i not >= 1000000000:
 
 None of the above","elif i >= 1000:
-elif i >= 1000 and not i >= 1000000 or i >= 1000000000:"
-"1| start = 0
+
+elif i >= 1000 and not i >= 1000000 or i >= 1000000000:","1| if i >= 1000000000:
+2|     print(""Billions!"")
+3| elif i >= 1000000:
+4|     print(""Millions!"")
+5| [fill in this blank]
+6|     print(""Thousands!"")
+The code above prints ""Billions!"" if i is greater than one billion, and ""Millions!"" if i is greater than one million.
+
+If inserted into the blank, which of the following segments of code will print ""Thousands!"" if i is greater than 1000, but only if i was not also greater than one million or one billion? (There may be more than one correct answer. Choose any correct answer.)","[""if i >= 1000:"", ""elif i >= 1000:"", ""if i >= 1000 and not i >= 1000000 or i >= 1000000000:"", ""elif i >= 1000 and not i >= 1000000 or i >= 1000000000:"", ""if i >= 1000 and i not >= 1000000 and i not >= 1000000000:"", ""elif i >= 1000 and i not >= 1000000 and i not >= 1000000000:"", ""None of the above""]","[""elif i >= 1000:"", ""elif i >= 1000 and not i >= 1000000 or i >= 1000000000:""]",True
+40,"1| start = 0
 2| finish = 10
 3| [fill in this blank]
 The code above should print all even numbers from start to finish (including start and finish). It should work even if the current values of start and finish are changed.
@@ -1225,9 +1511,23 @@ while i <= finish:
 
 print(range(start, finish, 2))
 
-None of the above","for i in range(start, finish + 1): if i % 2 == 0: print(i)
-if start % 2 == 1: i = start + 1 else: i = start while i <= finish: print(i) i += 2"
-"1| [fill in this blank]
+None of the above","for i in range(start, finish + 1):
+    if i % 2 == 0:
+        print(i)
+
+if start % 2 == 1:
+    i = start + 1
+else:
+    i = start
+while i <= finish:
+    print(i)
+    i += 2","1| start = 0
+2| finish = 10
+3| [fill in this blank]
+The code above should print all even numbers from start to finish (including start and finish). It should work even if the current values of start and finish are changed.
+
+Which of the following code segments would complete this function? (There may be more than one correct answer. Choose any correct answer.)","[""for i in range(start, finish + 1):\n    print(i)\n    i += 2"", ""for i in range(start, finish + 1):\n    if i % 2 == 1:\n        print(i)"", ""for i in range(start, finish + 1):\n    if i % 2 == 0:\n        print(i)"", ""while start <= finish:\n    print(start)\n    start += 2"", ""if start % 2 == 1:\n    i = start + 1\nelse:\n    i = start\nwhile i <= finish:\n    print(i)\n    i += 2"", ""if start % 2 == 0:\n    i = start + 1\nelse:\n    i = start\nwhile i <= finish:\n    print(i)\n    i += 2"", ""print(range(start, finish, 2))"", ""None of the above""]","[""for i in range(start, finish + 1):\n    if i % 2 == 0:\n        print(i)"", ""if start % 2 == 1:\n    i = start + 1\nelse:\n    i = start\nwhile i <= finish:\n    print(i)\n    i += 2""]",True
+41,"1| [fill in this blank]
  2|     if is_celsius and temperature > 0.0:
  3|         return True
  4|     elif not is_celsius and temperature > 32.0:
@@ -1262,8 +1562,20 @@ def will_melt(temperature = 38.0):
 def will_melt(temperature, is_celsius):
     is_celsius = True
 
-None of the above","def will_melt(temperature, is_celsius = True):"
-"1| try:
+None of the above","def will_melt(temperature, is_celsius = True):","1| [fill in this blank]
+ 2|     if is_celsius and temperature > 0.0:
+ 3|         return True
+ 4|     elif not is_celsius and temperature > 32.0:
+ 5|         return True
+ 6|     else:
+ 7|         return False
+ 8|
+ 9| will_melt(38.4)
+10| will_melt(100.6, is_celsius = False)
+The code above attempts to define and then call a function called will_melt. will_melt returns True if the temperature given by the positional parameter temperature is above the melting point of ice (32.0 or higher in Fahrenheit, 0.0 or higher in Celsius), False if it does not. By default, will_melt assumes is_celsius is True.
+
+Which of the following code segments could we insert in the blank to complete this function?","[""def will_melt(temperature):"", ""def will_melt(temperature, is_celsius):"", ""def will_melt(temperature = 38.0, is_celsius):"", ""def will_melt(temperature, is_celsius = True):"", ""def will_melt(temperature = 38.0, is_celsius = True):"", ""def will_melt(temperature):\n    is_celsius = True"", ""def will_melt(temperature = 38.0):\n    is_celsius = True"", ""def will_melt(temperature, is_celsius):\n    is_celsius = True"", ""None of the above""]","[""def will_melt(temperature, is_celsius = True):""]",False
+42,"1| try:
 2|     some_function()
 3| except:
 4|     print(""An error occurred!"")
@@ -1293,8 +1605,16 @@ else:
 finally:
     print(""A TypeError occurred!"")
 
-None of the above",None of the above
-"1| def check_even(an_int):
+None of the above",None of the above,"1| try:
+2|     some_function()
+3| except:
+4|     print(""An error occurred!"")
+5| [fill in this blank]
+6|
+The code segment above attempts to call some_function, and catches any errors that result.
+
+Imagine we wanted to modify this code so that we specifically catch TypeErrors and print ""A TypeError occurred!"". Which of the following code segments could we add to lines 5 and 6 to accomplish this? (There may be more than one correct answer. Choose any correct answer.)","[""except:\n    print(\""A TypeError occurred!\"")"", ""except TypeError:\n    print(\""A TypeError occurred!\"")"", ""except TypeError as ex:\n    print(\""A TypeError occurred!\"")"", ""try:\n    print(\""A TypeError occurred!\"")"", ""else:\n    print(\""A TypeError occurred!\"")"", ""finally:\n    print(\""A TypeError occurred!\"")"", ""None of the above""]","[""None of the above""]",True
+43,"1| def check_even(an_int):
 The function check_even should return True if an_int is even, False if it is not.
 
 Which of the following will correctly complete this function? (There may be more than one correct answer. Choose any correct answer.)
@@ -1323,11 +1643,27 @@ Which of the following will correctly complete this function? (There may be more
         return False
     return True
 
-None of the above","if an_int % 2 == 0: return True else: return False
-if an_int % 2 == 1: return False else: return True
-if an_int % 2 == 0: return True return False
-if an_int % 2 == 1: return False return True"
-"1| def average_odds(start, end):
+None of the above","    if an_int % 2 == 0:
+        return True
+    else:
+        return False
+
+    if an_int % 2 == 1:
+        return False
+    else:
+        return True
+
+    if an_int % 2 == 0:
+        return True
+    return False
+
+    if an_int % 2 == 1:
+        return False
+    return True","1| def check_even(an_int):
+The function check_even should return True if an_int is even, False if it is not.
+
+Which of the following will correctly complete this function? (There may be more than one correct answer. Choose any correct answer.)","[""    if an_int % 2 == 0:\n        return True\n    else:\n        return False"", ""    if an_int % 2 == 1:\n        return False\n    else:\n        return True"", ""    if an_int % 2 == 0:\n        return True\n    return False"", ""    if an_int % 2 == 1:\n        return True\n    return False"", ""    if an_int % 2 == 1:\n        return False\n    return True"", ""None of the above""]","[""    if an_int % 2 == 0:\n        return True\n    else:\n        return False"", ""    if an_int % 2 == 1:\n        return False\n    else:\n        return True"", ""    if an_int % 2 == 0:\n        return True\n    return False"", ""    if an_int % 2 == 1:\n        return False\n    return True""]",True
+44,"1| def average_odds(start, end):
 2|     sum = 0
 3|     count = 0
 4|     for i in range(start, end + 1):
@@ -1378,9 +1714,22 @@ Which of the following segments would correctly complete this function? (There m
             sum += i
             count += 1
 
-None of the above","if i % 2 == 1: sum += i count += 1
-if not (i % 2 == 0): sum += i count += 1"
-"1| if ""!!!"" in a_string:  
+None of the above","        if not (i % 2 == 0):
+            sum += i
+            count += 1
+
+        if i % 2 == 1:
+            sum += i
+            count += 1","1| def average_odds(start, end):
+2|     sum = 0
+3|     count = 0
+4|     for i in range(start, end + 1):
+5|         [fill in this blank]
+6|     return sum / count
+The function average_odds should return the average of all the odd numbers between start and end (inclusive).
+
+Which of the following segments would correctly complete this function? (There may be more than one correct answer. Choose any correct answer.)","[""        sum += i"", ""        count += 1"", ""        sum += i\n        count += 1"", ""        if i % 2 == 0:\n            sum += i\n        count += 1"", ""        if i % 2 == 0:\n            sum += i\n            count += 1"", ""        if not (i % 2 == 0):\n            sum += i\n        count += 1"", ""        if not (i % 2 == 0):\n            sum += i\n            count += 1"", ""        if i % 2 == 1:\n            sum += i\n        count += 1"", ""        if i % 2 == 1:\n            sum += i\n            count += 1"", ""        if not (i % 2 == 1):\n            sum += i\n        count += 1"", ""        if not (i % 2 == 1):\n            sum += i\n            count += 1"", ""None of the above""]","[""        if not (i % 2 == 0):\n            sum += i\n            count += 1"", ""        if i % 2 == 1:\n            sum += i\n            count += 1""]",True
+45,"1| if ""!!!"" in a_string:  
 
 2| 	print(""You're really excited!"")  
 
@@ -1428,8 +1777,26 @@ elif ""!"" in a_string or not (""!!"" in a_string or ""!!!"" in a_string):
 
 None of the above 
 
- ","elif ""!"" in a_string:"
-"1| start = 0  
+ ","elif ""!"" in a_string:","1| if ""!!!"" in a_string:
+
+2| 	print(""You're really excited!"")
+
+3| elif ""!!"" in a_string:
+
+4| 	print(""You're pretty excited!"")
+
+5| [fill in this blank]
+
+6| 	print(""You're excited!"")
+
+7| else:
+
+8| 	print(""Are you bored?"")
+
+The code above prints ""You're really excited!"" if a_string has the text ""!!!"" in it, and """"You're pretty excited!"" if a_string has the text ""!!"" in it.
+
+If inserted into the blank, which of the following segments of code will print ""You're excited!"" if a_string has the text ""!"" in it, but only if a_string did not also have ""!!"" or ""!!!"" in it, and still print ""Are you bored?"" only if the string has no exclamation points in it? (There may be more than one correct answer. Choose any correct answer.)","[""if \""!\"" in a_string:"", ""elif \""!\"" in a_string:"", ""if not \""!!\"" in a_string and not \""!!!\"" in a_string:"", ""elif not \""!!\"" in a_string and not \""!!!\"" in a_string:"", ""if \""!\"" in a_string or not (\""!!\"" in a_string or \""!!!\"" in a_string):"", ""elif \""!\"" in a_string or not (\""!!\"" in a_string or \""!!!\"" in a_string):"", ""None of the above""]","[""elif \""!\"" in a_string:""]",True
+46,"1| start = 0  
 
 2| finish = 10  
 
@@ -1483,8 +1850,20 @@ while start < finish:
  
 
 None of the above ","for i in range(start, finish + 1, 2):
-    print(i)"
-"1| [fill in this blank]  
+ print(i)
+
+while start <= finish:
+ print(start)
+ start += 2","1| start = 0
+
+2| finish = 10
+
+3| [fill in this blank]
+
+The code above should print every other number from start to finish (including start and finish).
+
+Which of the following code segments would complete this function? (There may be more than one correct answer. Choose any correct answer.)","[""for i in range(start, finish, 2):\n print(i)"", ""for i in range(start, finish + 1, 2):\n print(i)"", ""for i in range(start + 1, finish, 2):\n print(i)"", ""while start <= finish:\n print(start)\n start += 2"", ""while start < finish:\n print(start)\n start += 2"", ""while start <= finish:\n start += 2\n print(start)"", ""while start < finish:\n start += 2\n print(start)"", ""None of the above""]","[""for i in range(start, finish + 1, 2):\n print(i)"", ""while start <= finish:\n print(start)\n start += 2""]",True
+47,"1| [fill in this blank]  
 
 2| 	if is_weekend and time > 9:  
 
@@ -1547,8 +1926,30 @@ def wake_up(time, is_weekend):
 
  
 
-None of the above ","def wake_up(time, is_weekend = False):"
-"1| try:  
+None of the above ","def wake_up(time, is_weekend = False):","1| [fill in this blank]
+
+2| 	if is_weekend and time > 9:
+
+3| 		return True
+
+4| 	elif not is_weekend and time > 6:
+
+5| 		return True
+
+6| 	else:
+
+7| 		return False
+
+8|
+
+9| wake_up(5)
+
+10| wake_up(8, is_weekend = True)
+
+The code above attempts to define and then call a function called wake_up. wake_up returns True if the time given by the positional parameter time is after 9 on a weekend or 6 on a weekday, False if it does not. By default, wake_up assumes is_weekend is False.
+
+Which of the following code segments could we insert in the blank to complete this function?","[""def wake_up(time):"", ""def wake_up(time, is_weekend):"", ""def wake_up(time = 6, is_weekend):"", ""def wake_up(time = 6, is_weekend = False):"", ""def wake_up(time, is_weekend = False):"", ""def wake_up(time):\n is_weekend = False"", ""def wake_up(time = 6):\n is_weekend = False"", ""def wake_up(time, is_weekend):\n is_weekend = False"", ""None of the above""]","[""def wake_up(time, is_weekend = False):""]",False
+48,"1| try:  
 
 2| 	some_function()  
 
@@ -1608,8 +2009,22 @@ None of the above
 
  
 
- ",None of the above
-"1| def is_a_factor(number, potential_factor):  
+ ",None of the above,"1| try:
+
+2| 	some_function()
+
+3| except:
+
+4| 	print(""An error occurred!"")
+
+5| [fill in this blank]
+
+6|
+
+The code segment above attempts to call some_function, and catches any errors that result.
+
+Imagine we wanted to modify this code so that we specifically catch KeyError and print ""A KeyError occurred!"". Which of the following code segments could we add to lines 5 and 6 to accomplish this? (There may be more than one correct answer. Choose any correct answer.)","[""except:\n print(\""A KeyError occurred!\"")"", ""except KeyError:\n print(\""A KeyError occurred!\"")"", ""except KeyError as ex:\n print(\""A KeyError occurred!\"")"", ""try:\n print(\""A KeyError occurred!\"")"", ""else:\n print(\""A KeyError occurred!\"")"", ""finally:\n print(\""A KeyError occurred!\"")"", ""None of the above""]","[""None of the above""]",True
+49,"1| def is_a_factor(number, potential_factor):  
 
 The function is_a_factor should return True if potential_factor is a factor of number, False if it is not. potential_factor is a factor of number if potential_factor goes into number evenly (no remainder). 
 
@@ -1662,9 +2077,15 @@ return number % potential_factor == 0
  
 
 None of the above ","if number % potential_factor == 0:
-    return True
-return False"
-"1| def average_evens(start, end):  
+ return True
+return False
+
+return number % potential_factor == 0","1| def is_a_factor(number, potential_factor):
+
+The function is_a_factor should return True if potential_factor is a factor of number, False if it is not. potential_factor is a factor of number if potential_factor goes into number evenly (no remainder).
+
+Which of the following will correctly complete this function? (There may be more than one correct answer. Choose any correct answer.)","[""if number % potential_factor == 0:\n return True\nreturn False"", ""if number % potential_factor == 1:\n return True\nreturn False"", ""if number % potential_factor == 0:\n return False\nreturn True"", ""if number % potential_factor == 1:\n return False\nreturn True"", ""if number % potential_factor == 0:\n return False\nelse:\n return True"", ""if number % potential_factor == 1:\n return True\nelse:\n return False"", ""return number % potential_factor == 0"", ""None of the above""]","[""if number % potential_factor == 0:\n return True\nreturn False"", ""return number % potential_factor == 0""]",True
+50,"1| def average_evens(start, end):  
 
 2|         sum = 0  
 
@@ -1726,9 +2147,28 @@ None of the above
  
  
 
- ","if i % 2 == 0: sum += i count += 1
-if not (i % 2 == 1): sum += i count += 1"
-"What value will be printed for z?
+ ","        if i % 2 == 0:
+            sum += i
+            count += 1
+
+        if not (i % 2 == 1):
+            sum += i
+            count += 1","1| def average_evens(start, end):
+
+2|         sum = 0
+
+3|         count = 0
+
+4|         for i in range(start, end + 1):
+
+5|                 [fill in this blank]
+
+6|         return sum / count
+
+The function average_evens should return the average of all the even numbers between start and end (inclusive).
+
+Which of the following segments would correctly complete this function? (There may be more than one correct answer. Choose any correct answer.)","[""        sum += i"", ""        count += 1"", ""        sum += i\n        count += 1"", ""        if i % 2 == 0:\n            sum += i\n        count += 1"", ""        if i % 2 == 0:\n            sum += i\n            count += 1"", ""        if not (i % 2 == 0):\n            sum += i\n        count += 1"", ""        if not (i % 2 == 0):\n            sum += i\n            count += 1"", ""        if i % 2 == 1:\n            sum += i\n        count += 1"", ""        if i % 2 == 1:\n            sum += i\n            count += 1"", ""        if not (i % 2 == 1):\n            sum += i\n        count += 1"", ""        if not (i % 2 == 1):\n            sum += i\n            count += 1"", ""None of the above""]","[""        if i % 2 == 0:\n            sum += i\n            count += 1"", ""        if not (i % 2 == 1):\n            sum += i\n            count += 1""]",True
+51,"What value will be printed for z?
 
 initial = 7
 def f(x, y = 3, z = initial):
@@ -1746,27 +2186,37 @@ Pick one option from below:
 
 7
 
-Runtime error since not enough values are passed in the call to f",7
-"print(5**2)
+Runtime error since not enough values are passed in the call to f",7,"What value will be printed for z?
+
+initial = 7
+def f(x, y = 3, z = initial):
+    print(""x, y, z are:"", x, y, z)
+
+f(2, 5)","[""2"", ""3"", ""5"", ""7"", ""Runtime error since not enough values are passed in the call to f""]","[""7""]",False
+52,"print(5**2)
 What will be the output of this Python code?
 10
 25
 5
-None",25
-"for i in range(1, 4):
+None",25,"print(5**2)
+What will be the output of this Python code?","[""10"", ""25"", ""5"", ""None""]","[""25""]",False
+53,"for i in range(1, 4):
     print(i)
 What will be the output?
 0 1 2
 1 2 3
 1 2 3 4
-None",1 2 3
-"print(float(5))
+None",1 2 3,"for i in range(1, 4):
+    print(i)
+What will be the output?","[""0 1 2"", ""1 2 3"", ""1 2 3 4"", ""None""]","[""1 2 3""]",False
+54,"print(float(5))
 What will be the output?
 5
 5.0
 None
-Error",5.0
-"What value will be printed for x?
+Error",5.0,"print(float(5))
+What will be the output?","[""5"", ""5.0"", ""None"", ""Error""]","[""5.0""]",False
+55,"What value will be printed for x?
 
 initial = 7
 def f(x, y = 3, z = initial):
@@ -1784,22 +2234,32 @@ Pick one option from below:
 
 7
 
-Runtime error since two different values are provided for x",Runtime error since two different values are provided for x
-"x = [1, 2, 3]
+Runtime error since two different values are provided for x",Runtime error since two different values are provided for x,"What value will be printed for x?
+
+initial = 7
+def f(x, y = 3, z = initial):
+    print(""x, y, z are:"", x, y, z)
+
+f(2, x=5)","[""2"", ""3"", ""5"", ""7"", ""Runtime error since two different values are provided for x""]","[""Runtime error since two different values are provided for x""]",False
+56,"x = [1, 2, 3]
 print(x[0])
 What will be printed?
 1
 2
 None
-Error",1
-"y = [1, 2, 3]
+Error",1,"x = [1, 2, 3]
+print(x[0])
+What will be printed?","[""1"", ""2"", ""None"", ""Error""]","[""1""]",False
+57,"y = [1, 2, 3]
 print(y[-1])
 What is the output of this code?
 1
 2
 3
-None",3
-"What value will be printed for z?
+None",3,"y = [1, 2, 3]
+print(y[-1])
+What is the output of this code?","[""1"", ""2"", ""3"", ""None""]","[""3""]",False
+58,"What value will be printed for z?
 
 initial = 7
 def f(x, y = 3, z = initial):
@@ -1815,29 +2275,41 @@ Pick one option from below:
 
 0
 
-Runtime error since two different values are provided for initial.",7
-"def func(x):
+Runtime error since two different values are provided for initial.",7,"What value will be printed for z?
+
+initial = 7
+def f(x, y = 3, z = initial):
+    print (""x, y, z are:"", x, y, z)
+initial = 0
+f(2)","[""2"", ""7"", ""0"", ""Runtime error since two different values are provided for initial.""]","[""7""]",False
+59,"def func(x):
     return x * 2
 print(func(3))
 What is the output?
 6
 3
 9
-None",6
-"x = ""hello""
+None",6,"def func(x):
+    return x * 2
+print(func(3))
+What is the output?","[""6"", ""3"", ""9"", ""None""]","[""6""]",False
+60,"x = ""hello""
 print(len(x))
 What will be printed?
 4
 5
 None
-Error",5
-"print(5//2)
+Error",5,"x = ""hello""
+print(len(x))
+What will be printed?","[""4"", ""5"", ""None"", ""Error""]","[""5""]",False
+61,"print(5//2)
 What would be the output of this Python code?
 2
 2.0
 3
-None",2
-"What will the following code print if x = 3, y = 5, and z = 2?
+None",2,"print(5//2)
+What would be the output of this Python code?","[""2"", ""2.0"", ""3"", ""None""]","[""2""]",False
+62,"What will the following code print if x = 3, y = 5, and z = 2?
 
 if x < y and x < z:
     print(""a"")
@@ -1852,8 +2324,15 @@ a
 
 b
 
-c",c
-"What is printed by the following statements?
+c",c,"What will the following code print if x = 3, y = 5, and z = 2?
+
+if x < y and x < z:
+    print(""a"")
+elif y < x and y < z:
+    print(""b"")
+else:
+    print(""c"")","[""a"", ""b"", ""c""]","[""c""]",False
+63,"What is printed by the following statements?
 
 list= [5, 2, 1, 4, 9, 10]
 min_value = 0
@@ -1870,8 +2349,15 @@ Pick one option from below:
 
 0
 
-There is an error in the code so it cannot run.",0
-"What is printed by the following statements?
+There is an error in the code so it cannot run.",0,"What is printed by the following statements?
+
+list= [5, 2, 1, 4, 9, 10]
+min_value = 0
+for item in list:
+   if item < min_value:
+       min_value = item
+print(min_value)","[""10"", ""1"", ""0"", ""There is an error in the code so it cannot run.""]","[""0""]",False
+64,"What is printed by the following statements?
 
 mydict = {""cat"":12, ""dog"":6, ""elephant"":23, ""bear"":20}
 yourdict = mydict
@@ -1886,8 +2372,13 @@ None
 
 999
 
-Error, there are two different keys named elephant.",999
-"What is printed by the following statements?
+Error, there are two different keys named elephant.",999,"What is printed by the following statements?
+
+mydict = {""cat"":12, ""dog"":6, ""elephant"":23, ""bear"":20}
+yourdict = mydict
+yourdict[""elephant""] = 999
+print(mydict[""elephant""])","[""23"", ""None"", ""999"", ""Error, there are two different keys named elephant.""]","[""999""]",False
+65,"What is printed by the following statements?
 
 mydict = {""cat"":12, ""dog"":6, ""elephant"":23, ""bear"":20}
 answer = mydict.get(""cat"")//mydict.get(""dog"")
@@ -1901,8 +2392,12 @@ Pick one option from below:
 
 bear
 
-Error, divide is not a valid operation on dictionaries.",2
-"What is printed by the following statements?
+Error, divide is not a valid operation on dictionaries.",2,"What is printed by the following statements?
+
+mydict = {""cat"":12, ""dog"":6, ""elephant"":23, ""bear"":20}
+answer = mydict.get(""cat"")//mydict.get(""dog"")
+print(answer)","[""2"", ""0.5"", ""bear"", ""Error, divide is not a valid operation on dictionaries.""]","[""2""]",False
+66,"What is printed by the following statements?
 
 total = 0
 mydict = {""cat"":12, ""dog"":6, ""elephant"":23, ""bear"":20}
@@ -1919,8 +2414,15 @@ Pick one option from below:
 
 0
 
-61",43
-"How many lines will print out when the following code is executed?
+61",43,"What is printed by the following statements?
+
+total = 0
+mydict = {""cat"":12, ""dog"":6, ""elephant"":23, ""bear"":20}
+for akey in mydict:
+   if len(akey) > 3:
+      total = total + mydict[akey]
+print(total)","[""18"", ""43"", ""0"", ""61""]","[""43""]",False
+67,"How many lines will print out when the following code is executed?
 
 try:
     for i in range(5):
@@ -1938,8 +2440,14 @@ Pick one option from below:
 
 4
 
-5",4
-"What output will the following code produce?
+5",4,"How many lines will print out when the following code is executed?
+
+try:
+    for i in range(5):
+        print(1.0 / (3-i))
+except Exception as error_inst:
+    print(""Got an error"", error_inst)","[""0"", ""1"", ""3"", ""4"", ""5""]","[""4""]",False
+68,"What output will the following code produce?
 
 def cyu(s1, s2):
    if len(s1) > len(s2):
@@ -1957,8 +2465,16 @@ Goodbye
 
 s1
 
-s2",Goodbye
-"What will the following code output?
+s2",Goodbye,"What output will the following code produce?
+
+def cyu(s1, s2):
+   if len(s1) > len(s2):
+      print(s1)
+   else:
+      print(s2)
+
+cyu(""Hello"", ""Goodbye"")","[""Hello"", ""Goodbye"", ""s1"", ""s2""]","[""Goodbye""]",False
+69,"What will the following code output?
 
 def square(x):
     return x*x
@@ -1981,16 +2497,30 @@ Pick one option from below:
 
 25
 
-Error: y has a value but x is an unbound variable inside the square function",7
-"x = 5
+Error: y has a value but x is an unbound variable inside the square function",7,"What will the following code output?
+
+def square(x):
+    return x*x
+
+def g(y):
+    return y + 3
+
+def h(y):
+    return square(y) + 3
+
+print(h(2))","[""2"", ""5"", ""7"", ""25"", ""Error: y has a value but x is an unbound variable inside the square function""]","[""7""]",False
+70,"x = 5
 x += 3
 print(x)
 What will be printed?
 5
 3
 8
-None",8
-"What will the following function return?
+None",8,"x = 5
+x += 3
+print(x)
+What will be printed?","[""5"", ""3"", ""8"", ""None""]","[""8""]",False
+71,"What will the following function return?
 
 def addEm(x, y, z):
     print(x+y+z)
@@ -2001,8 +2531,11 @@ The value None
 
 The value of x+y+z
 
-The string 'x+y+z'",The value None
-"What will the following code output?
+The string 'x+y+z'",The value None,"What will the following function return?
+
+def addEm(x, y, z):
+    print(x+y+z)","[""The value None"", ""The value of x+y+z"", ""The string 'x+y+z'""]","[""The value None""]",False
+72,"What will the following code output?
 
 def square(x):
     y = x * x
@@ -2016,8 +2549,14 @@ Pick one option from below:
 
 16
 
-Error: can't put a function invocation inside parentheses",16
-"What will the following code output?
+Error: can't put a function invocation inside parentheses",16,"What will the following code output?
+
+def square(x):
+    y = x * x
+    return y
+
+print(square(square(2)))","[""8"", ""16"", ""Error: can't put a function invocation inside parentheses""]","[""16""]",False
+73,"What will the following code output?
 
 def cyu2(s1, s2):
     x = len(s1)
@@ -2040,8 +2579,19 @@ First one was longer
 
 Second one was at least as long
 
-Error",First one was longer
-"Which will print out first, square, g, or a number?
+Error",First one was longer,"What will the following code output?
+
+def cyu2(s1, s2):
+    x = len(s1)
+    y = len(s2)
+    return x-y
+
+z = cyu2(""Yes"", ""no"")
+if z > 0:
+    print(""First one was longer"")
+else:
+    print(""Second one was at least as long"")","[""1"", ""Yes"", ""First one was longer"", ""Second one was at least as long"", ""Error""]","[""First one was longer""]",False
+74,"Which will print out first, square, g, or a number?
 
 def square(x):
     print(""square"")
@@ -2059,8 +2609,18 @@ square
 
 g
 
-a number",g
-"How many lines will the following code print?
+a number",g,"Which will print out first, square, g, or a number?
+
+def square(x):
+    print(""square"")
+    return x*x
+
+def g(y):
+    print(""g"")
+    return y + 3
+
+print(square(g(2)))","[""square"", ""g"", ""a number""]","[""g""]",False
+75,"How many lines will the following code print?
 
 def show_me_numbers(list_of_ints):
     print(10)
@@ -2079,8 +2639,19 @@ Pick one option from below:
 
 2
 
-None",2
-"What happens when the following is executed?
+None",2,"How many lines will the following code print?
+
+def show_me_numbers(list_of_ints):
+    print(10)
+    print(""Next we'll accumulate the sum"")
+    accum = 0
+    for num in list_of_ints:
+        accum = accum + num
+    return accum
+    print(""All done with accumulation!"")
+
+show_me_numbers([4,2,3])","[""3"", ""2"", ""None""]","[""2""]",False
+76,"What happens when the following is executed?
 
 def display(msg: str):
     """"""Displays `msg` on the screen""""""
@@ -2096,8 +2667,14 @@ The value 2.52 is displayed on the screen.
 
 A runtime error occurs when the function is invoked because 2.5 is not a string.
 
-A runtime error occurs because the expression 'msg + 2' illegally attempts to concatenate a str and an int.",The value 4.5 is displayed on the screen.
-"What would be the result of running the following code?
+A runtime error occurs because the expression 'msg + 2' illegally attempts to concatenate a str and an int.",The value 4.5 is displayed on the screen.,"What happens when the following is executed?
+
+def display(msg: str):
+    """"""Displays `msg` on the screen""""""
+    print(msg + 2)
+
+display(2.5)","[""The value 4.5 is displayed on the screen."", ""The value 2.52 is displayed on the screen."", ""A runtime error occurs when the function is invoked because 2.5 is not a string."", ""A runtime error occurs because the expression 'msg + 2' illegally attempts to concatenate a str and an int.""]","[""The value 4.5 is displayed on the screen.""]",False
+77,"What would be the result of running the following code?
 
 x = 3 * 2
 y = 1
@@ -2116,8 +2693,17 @@ Pick one option from below:
 
 10
 
-Code will give an error because x and z do not match.",4
-"What would be the result of running the following code?
+Code will give an error because x and z do not match.",4,"What would be the result of running the following code?
+
+x = 3 * 2
+y = 1
+
+def subtract(z):
+    y = 10
+    return y - z
+
+print(subtract(x))","[""4"", ""6"", ""10"", ""Code will give an error because x and z do not match.""]","[""4""]",False
+78,"What would be the result of running the following code?
 
 def adding(x):
     y = 3
@@ -2136,8 +2722,19 @@ Pick one option from below:
 
 12
 
-There is an error in the code.",There is an error in the code.
-"What would be the result of running the following code?
+There is an error in the code.",There is an error in the code.,"What would be the result of running the following code?
+
+def adding(x):
+    y = 3
+    z = y + x + x
+    return z
+
+def producing(x):
+    z = x * y
+    return z
+
+print(producing(adding(4)))","[""33"", ""12"", ""There is an error in the code.""]","[""There is an error in the code.""]",False
+79,"What would be the result of running the following code?
 
 x = 9
 
@@ -2155,8 +2752,16 @@ Pick one option from below:
 
 10
 
-Error, local variable 'x' is referenced before assignment.","Error, local variable 'x' is referenced before assignment."
-"How many times will the for loop iterate in the following statements?
+Error, local variable 'x' is referenced before assignment.","Error, local variable 'x' is referenced before assignment.","What would be the result of running the following code?
+
+x = 9
+
+def adding():
+    x+=1
+    print(x)
+
+adding()","[""1"", ""9"", ""10"", ""Error, local variable 'x' is referenced before assignment.""]","[""Error, local variable 'x' is referenced before assignment.""]",False
+80,"How many times will the for loop iterate in the following statements?
 
 p = [3, 4, ""Me"", 3, [], ""Why"", 0, ""Tell"", 9.3]
 for ch in p:
@@ -2170,8 +2775,12 @@ Pick one option from below:
 
 15
 
-Error, the for statement needs to use the range function.",9
-"How many times is the word HELLO printed by the following statements?
+Error, the for statement needs to use the range function.",9,"How many times will the for loop iterate in the following statements?
+
+p = [3, 4, ""Me"", 3, [], ""Why"", 0, ""Tell"", 9.3]
+for ch in p:
+   print(ch)","[""8"", ""9"", ""15"", ""Error, the for statement needs to use the range function.""]","[""9""]",False
+81,"How many times is the word HELLO printed by the following statements?
 
 s = ""python rocks""
 for ch in s[3:8]:
@@ -2185,8 +2794,12 @@ Pick one option from below:
 
 6
 
-Error, the for statement cannot use slice.",5
-"How many times is the letter p printed by the following statements?
+Error, the for statement cannot use slice.",5,"How many times is the word HELLO printed by the following statements?
+
+s = ""python rocks""
+for ch in s[3:8]:
+   print(""HELLO"")","[""4"", ""5"", ""6"", ""Error, the for statement cannot use slice.""]","[""5""]",False
+82,"How many times is the letter p printed by the following statements?
 
 s = ""python""
 for idx in range(len(s)):
@@ -2202,8 +2815,12 @@ Pick one option from below:
 
 3
 
-6",3
-"The following code contains an infinite loop. Which is the best explanation for why the loop does not terminate?
+6",3,"How many times is the letter p printed by the following statements?
+
+s = ""python""
+for idx in range(len(s)):
+   print(s[idx % 2])","[""0"", ""1"", ""2"", ""3"", ""6""]","[""3""]",False
+83,"The following code contains an infinite loop. Which is the best explanation for why the loop does not terminate?
 
 n = 10
 answer = 1
@@ -2220,8 +2837,15 @@ answer starts at 1 and is incremented by n each time, so it will always be posit
 
 You cannot compare n to 0 in while loop.  You must compare it to another variable.
 
-In the while loop body, we must set n to False, and this code does not do that.","n starts at 10 and is incremented by 1 each time through the loop, so it will always be positive"
-"What is printed by the following statements?
+In the while loop body, we must set n to False, and this code does not do that.","n starts at 10 and is incremented by 1 each time through the loop, so it will always be positive","The following code contains an infinite loop. Which is the best explanation for why the loop does not terminate?
+
+n = 10
+answer = 1
+while ( n > 0 ):
+  answer = answer + n
+  n = n + 1
+print(answer)","[""n starts at 10 and is incremented by 1 each time through the loop, so it will always be positive"", ""answer starts at 1 and is incremented by n each time, so it will always be positive"", ""You cannot compare n to 0 in while loop.  You must compare it to another variable."", ""In the while loop body, we must set n to False, and this code does not do that.""]","[""n starts at 10 and is incremented by 1 each time through the loop, so it will always be positive""]",False
+84,"What is printed by the following statements?
 
 alist = [1,3,5]
 blist = [2,4,6]
@@ -2235,8 +2859,12 @@ Pick one option from below:
 
 [1,3,5,2,4,6]
 
-[3,7,11]","[1,3,5,2,4,6]"
-"What will be stored in the variable ty below?
+[3,7,11]","[1,3,5,2,4,6]","What is printed by the following statements?
+
+alist = [1,3,5]
+blist = [2,4,6]
+print(alist + blist)","[""6"", ""[1,2,3,4,5,6]"", ""[1,3,5,2,4,6]"", ""[3,7,11]""]","[""[1,3,5,2,4,6]""]",False
+85,"What will be stored in the variable ty below?
 
 qu = ""wow, welcome week!""
 ty = qu.index(""we"")
@@ -2251,8 +2879,11 @@ Pick one option from below:
 
 14
 
-There is an error.",5
-"What will be stored in the variable ty below?
+There is an error.",5,"What will be stored in the variable ty below?
+
+qu = ""wow, welcome week!""
+ty = qu.index(""we"")","[""5"", ""6"", ""13"", ""14"", ""There is an error.""]","[""5""]",False
+86,"What will be stored in the variable ty below?
 
 qu = ""wow, welcome week! Were you wanting to go?""
 ty = qu.count(""we"")
@@ -2265,8 +2896,11 @@ Pick one option from below:
 
 3
 
-There is an error.",2
-"What will be stored in the variable ht below?
+There is an error.",2,"What will be stored in the variable ty below?
+
+qu = ""wow, welcome week! Were you wanting to go?""
+ty = qu.count(""we"")","[""0"", ""2"", ""3"", ""There is an error.""]","[""2""]",False
+87,"What will be stored in the variable ht below?
 
 rooms = ['bathroom', 'kitchen', 'living room', 'bedroom', 'closet', ""foyer""]
 ht = rooms.index(""garden"")
@@ -2277,8 +2911,11 @@ Pick one option from below:
 
 -1
 
-There is an error.",There is an error.
-"What is printed by the following statements?
+There is an error.",There is an error.,"What will be stored in the variable ht below?
+
+rooms = ['bathroom', 'kitchen', 'living room', 'bedroom', 'closet', ""foyer""]
+ht = rooms.index(""garden"")","[""0"", ""-1"", ""There is an error.""]","[""There is an error.""]",False
+88,"What is printed by the following statements?
 
 s = ""python rocks""
 print(s[2] + s[-4])
@@ -2293,8 +2930,11 @@ ps
 
 nn
 
-Error, you cannot use the [ ] operator with the + operator.",to
-"What is printed by the following statements?
+Error, you cannot use the [ ] operator with the + operator.",to,"What is printed by the following statements?
+
+s = ""python rocks""
+print(s[2] + s[-4])","[""tr"", ""to"", ""ps"", ""nn"", ""Error, you cannot use the [ ] operator with the + operator.""]","[""to""]",False
+89,"What is printed by the following statements?
 
 s = ""python rocks""
 print(s[3:8])
@@ -2307,8 +2947,11 @@ rocks
 
 hon r
 
-Error, you cannot have two numbers inside the [ ].",hon r
-"What is printed by the following statements?
+Error, you cannot have two numbers inside the [ ].",hon r,"What is printed by the following statements?
+
+s = ""python rocks""
+print(s[3:8])","[""python"", ""rocks"", ""hon r"", ""Error, you cannot have two numbers inside the [ ].""]","[""hon r""]",False
+90,"What is printed by the following statements?
 
 L = [0.34, '6', 'SI106', 'Python', -2]
 print(len(L[1:-1]))
@@ -2321,8 +2964,11 @@ Pick one option from below:
 
 4
 
-5",3
-"What will the output be for the following code?
+5",3,"What is printed by the following statements?
+
+L = [0.34, '6', 'SI106', 'Python', -2]
+print(len(L[1:-1]))","[""2"", ""3"", ""4"", ""5""]","[""3""]",False
+91,"What will the output be for the following code?
 
 let = ""z""
 let_two = ""p""
@@ -2340,8 +2986,14 @@ pzpzpzpzpz
 
 pppppzzzzz
 
-None of the above, an error will occur.",pzpzpzpzpz
-"What value is printed when the following statement executes?
+None of the above, an error will occur.",pzpzpzpzpz,"What will the output be for the following code?
+
+let = ""z""
+let_two = ""p""
+c = let_two + let
+m = c*5
+print(m)","[""zpzpzpzpzp"", ""zzzzzppppp"", ""pzpzpzpzpz"", ""pppppzzzzz"", ""None of the above, an error will occur.""]","[""pzpzpzpzpz""]",False
+92,"What value is printed when the following statement executes?
 
 print(int(53.785))
 
@@ -2353,8 +3005,10 @@ Nothing is printed. It generates a runtime error.
 
 54
 
-53.785",53
-"What value is printed when the following statement executes?
+53.785",53,"What value is printed when the following statement executes?
+
+print(int(53.785))","[""Nothing is printed. It generates a runtime error."", ""53"", ""54"", ""53.785""]","[""53""]",False
+93,"What value is printed when the following statement executes?
 
 print(18 % 4)
 
@@ -2366,8 +3020,10 @@ Pick one option from below:
 
 4
 
-2",2
-"What is the value of the following expression:
+2",2,"What value is printed when the following statement executes?
+
+print(18 % 4)","[""4.25"", ""5"", ""4"", ""2""]","[""2""]",False
+94,"What is the value of the following expression:
 
 16 - 2 * 5 // 3 + 1
 
@@ -2379,8 +3035,10 @@ Pick one option from below:
 
 3
 
-13.667",14
-"What is printed by the following statements?
+13.667",14,"What is the value of the following expression:
+
+16 - 2 * 5 // 3 + 1","[""14"", ""24"", ""3"", ""13.667""]","[""14""]",False
+95,"What is printed by the following statements?
 
 alist = [4,2,8,6,5]
 blist = alist * 2
@@ -2393,8 +3051,13 @@ Pick one option from below:
 
 [4,2,8,999,5]
 
-[4,2,8,6,5]","[4,2,8,6,5]"
-"What is printed by the following statements:
+[4,2,8,6,5]","[4,2,8,6,5]","What is printed by the following statements?
+
+alist = [4,2,8,6,5]
+blist = alist * 2
+blist[3] = 999
+print(alist)","[""[4,2,8,999,5,4,2,8,6,5]"", ""[4,2,8,999,5]"", ""[4,2,8,6,5]""]","[""[4,2,8,6,5]""]",False
+96,"What is printed by the following statements:
 
 s = ""Ball""
 s[0] = ""C""
@@ -2406,8 +3069,12 @@ Ball
 
 Call
 
-Error",Error
-"What is printed by the following statements?
+Error",Error,"What is printed by the following statements:
+
+s = ""Ball""
+s[0] = ""C""
+print(s)","[""Ball"", ""Call"", ""Error""]","[""Error""]",False
+97,"What is printed by the following statements?
 
 s = ""python rocks""
 print(s[1]*s.index(""n""))
@@ -2420,8 +3087,11 @@ yyyyy
 
 n
 
-Error, you cannot combine all those things together.",yyyyy
-"What is printed by the following statements?
+Error, you cannot combine all those things together.",yyyyy,"What is printed by the following statements?
+
+s = ""python rocks""
+print(s[1]*s.index(""n""))","[""yyyyy"", ""55555"", ""n"", ""Error, you cannot combine all those things together.""]","[""yyyyy""]",False
+98,"What is printed by the following statements?
 
 v = 2.34567
 print('{:.1f} {:.2f} {:.7f}'.format(v, v, v))
@@ -2432,8 +3102,11 @@ Pick one option from below:
 
 2.3 2.34 2.34567
 
-2.3 2.35 2.3456700",2.3 2.35 2.3456700
-"What is printed by the following statements:
+2.3 2.35 2.3456700",2.3 2.35 2.3456700,"What is printed by the following statements?
+
+v = 2.34567
+print('{:.1f} {:.2f} {:.7f}'.format(v, v, v))","[""2.34567 2.34567 2.34567"", ""2.3 2.34 2.34567"", ""2.3 2.35 2.3456700""]","[""2.3 2.35 2.3456700""]",False
+99,"What is printed by the following statements:
 
 s = ""ball""
 r = """"
@@ -2447,8 +3120,14 @@ Ball
 
 BALL
 
-LLAB",LLAB
-"Consider the following alternative way to swap the values of variables x and y. What's wrong with it?
+LLAB",LLAB,"What is printed by the following statements:
+
+s = ""ball""
+r = """"
+for item in s:
+   r = item.upper() + r
+print(r)","[""Ball"", ""BALL"", ""LLAB""]","[""LLAB""]",False
+100,"Consider the following alternative way to swap the values of variables x and y. What's wrong with it?
 
 # assume x and y already have values assigned to them
 y = x
@@ -2460,4 +3139,8 @@ You can't use different variable names on the left and right side of an assignme
 
 At the end, x still has it's original value instead of y's original value.
 
-Actually, it works just fine!","At the end, x still has it's original value instead of y's original value."
+Actually, it works just fine!","At the end, x still has it's original value instead of y's original value.","Consider the following alternative way to swap the values of variables x and y. What's wrong with it?
+
+# assume x and y already have values assigned to them
+y = x
+x = y","[""You can't use different variable names on the left and right side of an assignment statement."", ""At the end, x still has it's original value instead of y's original value."", ""Actually, it works just fine!""]","[""At the end, x still has it's original value instead of y's original value.""]",False
